@@ -15,6 +15,21 @@ export const metadata: Metadata = {
 export default function Article() {
   return (
     <article>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              { "@type": "Question", name: "Quelles sont les conditions pour devenir traducteur assermenté ?", acceptedAnswer: { "@type": "Answer", text: "Il faut être de nationalité française ou ressortissant européen, avoir un casier judiciaire vierge, justifier de compétences linguistiques solides, posséder idéalement un diplôme en traduction ou en droit, avoir une expérience professionnelle significative et être inscrit en tant que professionnel indépendant." } },
+              { "@type": "Question", name: "Combien de temps prend la procédure pour devenir traducteur assermenté ?", acceptedAnswer: { "@type": "Answer", text: "Entre 6 et 18 mois entre le dépôt du dossier et la prestation de serment, selon les Cours d'appel." } },
+              { "@type": "Question", name: "Le statut de traducteur assermenté est-il renouvelable ?", acceptedAnswer: { "@type": "Answer", text: "Oui. L'inscription est accordée pour une période probatoire de 3 ans, renouvelable ensuite par périodes de 5 ans, sur dossier." } },
+              { "@type": "Question", name: "Quelle différence entre expert judiciaire et traducteur assermenté ?", acceptedAnswer: { "@type": "Answer", text: "Les deux appellations désignent la même réalité. Le titre officiel est 'expert judiciaire en traduction', mais l'appellation courante est 'traducteur assermenté'. Les traductions qu'il produit ont la même valeur légale." } },
+            ],
+          }),
+        }}
+      />
       <section className="bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 py-16 lg:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <Link href="/blog" className="inline-flex items-center gap-2 text-navy-300 hover:text-gold-400 text-sm mb-8 transition-colors">
@@ -30,6 +45,14 @@ export default function Article() {
 
       <section className="py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 prose prose-navy max-w-none">
+          <div className="not-prose bg-gold-50 border border-gold-200 rounded-xl p-4 mb-8 flex gap-3 items-start">
+            <span className="text-gold-600 text-lg shrink-0">→</span>
+            <p className="text-navy-700 text-sm leading-relaxed">
+              <strong>Vous cherchez un traducteur assermenté pour votre dossier, pas la procédure pour le devenir ?</strong>{" "}
+              <Link href="/devis" className="text-gold-600 font-semibold hover:underline">Demandez un devis gratuit en 2 minutes →</Link>
+            </p>
+          </div>
+
           <p className="text-lg text-navy-600 leading-relaxed">
             Devenir <strong>traducteur assermenté</strong> (ou traducteur expert judiciaire) est un objectif pour de nombreux traducteurs professionnels souhaitant exercer dans le domaine juridique. Ce statut confère la capacité de produire des traductions ayant une <strong>valeur légale officielle</strong>. Voici les étapes et conditions à remplir.
           </p>

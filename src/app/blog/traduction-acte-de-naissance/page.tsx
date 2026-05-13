@@ -15,6 +15,19 @@ export const metadata: Metadata = {
 export default function Article() {
   return (
     <article>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              { "@type": "Question", name: "Quelle est la durée de validité d'une traduction d'acte de naissance ?", acceptedAnswer: { "@type": "Answer", text: "La traduction assermentée elle-même n'a pas de date d'expiration. En revanche, l'acte de naissance original doit souvent être récent (moins de 3 ou 6 mois selon l'organisme). Si vous devez refaire l'acte, la traduction devra également être refaite." } },
+              { "@type": "Question", name: "Peut-on envoyer une copie numérique de l'acte de naissance ?", acceptedAnswer: { "@type": "Answer", text: "Oui, un scan ou une photo lisible de votre acte de naissance suffit pour la réalisation du devis et de la traduction. La traduction assermentée finale vous sera envoyée en PDF et/ou par courrier postal." } },
+            ],
+          }),
+        }}
+      />
       <section className="bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 py-16 lg:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <Link href="/blog" className="inline-flex items-center gap-2 text-navy-300 hover:text-gold-400 text-sm mb-8 transition-colors">
@@ -67,7 +80,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Prix et délais</h2>
           <p className="text-navy-600 leading-relaxed">
-            Le prix d&apos;une traduction assermentée d&apos;acte de naissance se situe entre <strong>45 et 75€</strong> selon la langue. Le délai standard est de 2 à 3 jours ouvrables. Un service express sous 24h est disponible moyennant un supplément.
+            Le prix d&apos;une traduction assermentée d&apos;acte de naissance se situe entre <strong>55 et 85€</strong> selon la langue. Le délai standard est de 2 à 3 jours ouvrables. Un service express sous 24h est disponible moyennant un supplément.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Faut-il une apostille ?</h2>
@@ -80,6 +93,7 @@ export default function Article() {
             <ul className="space-y-2">
               <li><Link href="/blog/traduction-assermentee-acte-de-mariage" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée d&apos;un acte de mariage →</Link></li>
               <li><Link href="/blog/apostille-traduction-assermentee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Apostille et traduction assermentée : guide pratique →</Link></li>
+              <li><Link href="/traduction-immigration" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction pour démarches d&apos;immigration (visa, titre de séjour, naturalisation) →</Link></li>
               <li><Link href="/traduction-documents-officiels" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Tous nos services de traduction de documents officiels →</Link></li>
             </ul>
           </div>

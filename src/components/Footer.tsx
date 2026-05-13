@@ -130,7 +130,7 @@ export function Footer() {
             </a>
           </p>
           <p>
-            Site réalisé par{" "}
+            Site traduit par{" "}
             <a
               href="https://willypaul.fr"
               target="_blank"
@@ -138,6 +138,15 @@ export function Footer() {
               className="hover:text-navy-300 transition-colors"
             >
               willypaul.fr
+            </a>
+            {" "}· conçu par{" "}
+            <a
+              href="https://www.timevo.io/fr"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-navy-300 transition-colors"
+            >
+              Timevo
             </a>
           </p>
         </div>

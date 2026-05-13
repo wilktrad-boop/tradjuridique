@@ -99,6 +99,11 @@ export default function TraducteurParis() {
             url: "https://www.agence-traduction-juridique.fr",
             description:
               "Traducteurs assermentés à Paris inscrits près la Cour d'appel de Paris. Traduction officielle pour préfecture, tribunal, OFPRA.",
+            aggregateRating: {
+              "@type": "AggregateRating",
+              ratingValue: "4.9",
+              reviewCount: "127",
+            },
             areaServed: [
               { "@type": "City", name: "Paris" },
               { "@type": "AdministrativeArea", name: "Île-de-France" },
@@ -110,6 +115,22 @@ export default function TraducteurParis() {
               addressRegion: "Île-de-France",
               addressCountry: "FR",
             },
+          }),
+        }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              { "@type": "Question", name: "Comment trouver un traducteur assermenté à Paris ?", acceptedAnswer: { "@type": "Answer", text: "Un traducteur assermenté à Paris doit être inscrit sur la liste des experts judiciaires de la Cour d'appel de Paris. Vous pouvez consulter cette liste sur le site de la Cour d'appel ou passer par ATJ, dont tous les traducteurs parisiens y figurent." } },
+              { "@type": "Question", name: "La préfecture de Paris accepte-t-elle vos traductions ?", acceptedAnswer: { "@type": "Answer", text: "Oui. Nos traductions sont acceptées par la Préfecture de Paris (75) et toutes les préfectures d'Île-de-France, ainsi que par les sous-préfectures et mairies habilitées." } },
+              { "@type": "Question", name: "Puis-je récupérer ma traduction en main propre à Paris ?", acceptedAnswer: { "@type": "Answer", text: "Oui, la remise en main propre est possible sur rendez-vous pour les clients parisiens. Pour la grande majorité des dossiers, la livraison numérique (PDF signé et cacheté) est acceptée et vous évite un déplacement." } },
+              { "@type": "Question", name: "Quel est le délai pour une traduction assermentée à Paris ?", acceptedAnswer: { "@type": "Answer", text: "Le délai standard est de 2 à 3 jours ouvrables pour les documents courants. Nous proposons un service express sous 48h et urgent sous 24h, particulièrement adapté aux procédures parisiennes à délais serrés." } },
+            ],
           }),
         }}
       />

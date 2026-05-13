@@ -141,6 +141,22 @@ export default function HomePage() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              { "@type": "Question", name: "Quelle est la différence entre traduction assermentée et certifiée ?", acceptedAnswer: { "@type": "Answer", text: "La traduction assermentée est réalisée par un traducteur inscrit sur la liste des experts judiciaires d'une Cour d'appel et obligatoire pour les administrations françaises. La traduction certifiée est une attestation de conformité, suffisante pour des usages privés ou certains organismes étrangers." } },
+              { "@type": "Question", name: "Combien coûte une traduction assermentée ?", acceptedAnswer: { "@type": "Answer", text: "Chez ATJ, les tarifs démarrent à 55 € par page pour un délai standard de 5 jours. Un devis gratuit est disponible en ligne sous 2 heures." } },
+              { "@type": "Question", name: "Quel est le délai pour obtenir une traduction assermentée ?", acceptedAnswer: { "@type": "Answer", text: "Le délai standard est de 5 jours ouvrables. Un service express en 48 h et un service urgent en 24 h sont également disponibles." } },
+              { "@type": "Question", name: "Mes documents sont-ils traités de manière confidentielle ?", acceptedAnswer: { "@type": "Answer", text: "Oui. Tous les documents sont traités avec une confidentialité stricte, ne sont jamais partagés avec des tiers et sont supprimés après livraison." } },
+              { "@type": "Question", name: "Faut-il envoyer les documents originaux ?", acceptedAnswer: { "@type": "Answer", text: "Non, dans la plupart des cas. Une copie numérique (scan ou photo) suffit. Les originaux ne sont nécessaires que si l'administration destinataire l'exige." } },
+            ],
+          }),
+        }}
+      />
 
       {/* Hero */}
       <section className="relative bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 overflow-hidden">
@@ -490,7 +506,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-3 gap-8">
             {[
               { href: "/blog/difference-traduction-assermentee-certifiee", cat: "Guide", title: "Assermentée ou certifiée : quelle différence ?", desc: "Comprendre les deux types de traduction pour ne pas se tromper de service." },
-              { href: "/blog/traduction-acte-de-naissance", cat: "État civil", title: "Traduction d'un acte de naissance", desc: "Naturalisation, mariage, immigration : quand et comment faire traduire votre acte." },
+              { href: "/blog/traducteur-assermente-cour-appel-liste", cat: "Guide", title: "Listes officielles des traducteurs assermentés", desc: "Comment trouver et vérifier un traducteur inscrit auprès d'une Cour d'appel." },
               { href: "/blog/prix-traduction-assermentee", cat: "Tarifs", title: "Prix d'une traduction assermentée", desc: "Tarifs moyens par type de document et par langue en 2026." },
             ].map((article) => (
               <Link
@@ -508,6 +524,44 @@ export default function HomePage() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="bg-navy-50/50 py-20 lg:py-28">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
+              Questions fréquentes
+            </h2>
+            <p className="text-navy-600 text-lg">
+              Tout ce que vous devez savoir avant de faire traduire un document juridique.
+            </p>
+          </div>
+          <div className="space-y-3">
+            {([
+              { q: "Quelle est la différence entre traduction assermentée et certifiée ?", a: "La traduction assermentée est réalisée par un traducteur inscrit sur la liste des experts judiciaires d'une Cour d'appel et obligatoire pour les administrations françaises (préfecture, OFPRA, tribunal). La traduction certifiée est une traduction accompagnée d'une attestation de conformité, suffisante pour des usages privés ou certains organismes étrangers." },
+              { q: "Combien coûte une traduction assermentée ?", a: "Le tarif varie selon la langue, le type de document et le délai. Chez ATJ, nos tarifs démarrent à 55 € par page pour un délai standard de 5 jours. Un devis gratuit et précis est disponible en ligne sous 2 heures." },
+              { q: "Quel est le délai pour obtenir une traduction assermentée ?", a: "Le délai standard est de 5 jours ouvrables. Nous proposons aussi un service express en 48 h et un service urgent en 24 h pour les démarches prioritaires." },
+              { q: "Mes documents sont-ils traités de manière confidentielle ?", a: "Oui. Tous vos documents sont traités avec une confidentialité stricte. Ils ne sont jamais partagés avec des tiers et sont supprimés après livraison de la traduction." },
+              { q: "Faut-il envoyer les documents originaux ?", a: "Non, dans la plupart des cas. Une copie numérique (scan ou photo) suffit pour réaliser la traduction. Les originaux ne sont nécessaires que si l'administration destinataire l'exige explicitement." },
+            ] as { q: string; a: string }[]).map((item, i) => (
+              <details key={i} className="group bg-white rounded-xl border border-navy-100 overflow-hidden">
+                <summary className="flex items-center justify-between px-6 py-5 cursor-pointer font-heading font-semibold text-navy-900 list-none">
+                  <span>{item.q}</span>
+                  <span className="ml-4 text-gold-500 text-xl shrink-0 transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <div className="px-6 pb-5 text-navy-600 text-sm leading-relaxed border-t border-navy-50">
+                  {item.a}
+                </div>
+              </details>
+            ))}
+          </div>
+          <div className="text-center mt-10">
+            <Link href="/faq" className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-700 font-semibold transition-colors">
+              Voir toutes les questions fréquentes <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </section>

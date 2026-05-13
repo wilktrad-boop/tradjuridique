@@ -5,14 +5,14 @@ import { Check, ArrowRight, AlertCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Tarifs Traduction Juridique | Prix Traduction Assermentée",
   description:
-    "Découvrez nos tarifs pour la traduction juridique assermentée et certifiée. Prix compétitifs à partir de 45€/page. Devis gratuit et sans engagement.",
+    "Découvrez nos tarifs pour la traduction juridique assermentée et certifiée. Prix compétitifs à partir de 55€/page. Devis gratuit et sans engagement.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr/tarifs" },
 };
 
 const plans = [
   {
     name: "Standard",
-    price: "45",
+    price: "55",
     unit: "/ page",
     delay: "5 jours ouvrables",
     description: "Pour les projets sans urgence particulière.",
@@ -28,7 +28,7 @@ const plans = [
   },
   {
     name: "Express",
-    price: "68",
+    price: "78",
     unit: "/ page",
     delay: "48 heures",
     description: "Traitement prioritaire pour les urgences.",
@@ -44,7 +44,7 @@ const plans = [
   },
   {
     name: "Urgent",
-    price: "90",
+    price: "100",
     unit: "/ page",
     delay: "24 heures",
     description: "Livraison le jour même ou le lendemain.",

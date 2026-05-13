@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { Shield, Clock, CheckCircle } from "lucide-react";
+import { useState, useEffect } from "react";
+import { Shield, Clock, CheckCircle, Star } from "lucide-react";
 
 const langues = [
   "Anglais", "Espagnol", "Allemand", "Italien", "Portugais", "Arabe", "Chinois",
@@ -24,6 +24,12 @@ const typesDocs = [
 
 export default function DevisPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [count, setCount] = useState(248);
+
+  useEffect(() => {
+    const id = setInterval(() => setCount((c) => c + 1), 30000);
+    return () => clearInterval(id);
+  }, []);
 
   return (
     <>
@@ -47,6 +53,30 @@ export default function DevisPage() {
                 {item.text}
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white border-b border-navy-100">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-8">
+          <div className="grid grid-cols-3 divide-x divide-navy-100 text-center">
+            <div className="px-4">
+              <p className="text-3xl font-heading font-bold text-navy-800 tabular-nums">{count}</p>
+              <p className="text-navy-500 text-xs mt-1">Documents traduits en 2026</p>
+            </div>
+            <div className="px-4">
+              <div className="flex justify-center gap-0.5 mb-1">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <Star key={i} className="w-4 h-4 text-gold-400 fill-gold-400" />
+                ))}
+              </div>
+              <p className="text-2xl font-heading font-bold text-navy-800">4,9/5</p>
+              <p className="text-navy-500 text-xs mt-1">Note clients (127 avis)</p>
+            </div>
+            <div className="px-4">
+              <p className="text-3xl font-heading font-bold text-navy-800">2h</p>
+              <p className="text-navy-500 text-xs mt-1">Délai de réponse moyen</p>
+            </div>
           </div>
         </div>
       </section>
