@@ -73,8 +73,8 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <Script
-          src="https://app.rybbit.io/api/script.js"
-          data-site-id="f8920d8225d7"
+          src="https://mesure.timevo.io/api/script.js"
+          data-site-id="85053396b559"
           strategy="afterInteractive"
         />
       </body>
