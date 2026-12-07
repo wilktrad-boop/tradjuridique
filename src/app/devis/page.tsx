@@ -116,6 +116,8 @@ export default function DevisPage() {
                 className="space-y-8"
               >
                 <input type="hidden" name="_subject" value="Nouveau devis - ATJ" />
+                {/* Honeypot anti-spam Formspree : invisible pour les visiteurs, les robots le remplissent */}
+                <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: "none" }} />
                 {/* Coordonnées */}
                 <div>
                   <h2 className="text-xl font-heading font-bold text-navy-900 mb-6 pb-3 border-b border-navy-100">

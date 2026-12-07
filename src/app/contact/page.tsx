@@ -131,6 +131,8 @@ export default function ContactPage() {
                     className="space-y-6"
                   >
                     <input type="hidden" name="_subject" value="Nouveau message - ATJ Contact" />
+                    {/* Honeypot anti-spam Formspree : invisible pour les visiteurs, les robots le remplissent */}
+                    <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: "none" }} />
                     <div className="grid sm:grid-cols-2 gap-6">
                       <div>
                         <label className="block text-sm font-medium text-navy-700 mb-2">
