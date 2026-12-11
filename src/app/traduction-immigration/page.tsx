@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction pour l'Immigration | Visa, Titre de Séjour, OFPRA | ATJ",
+  title: "Traduction pour l'immigration : visa, séjour, OFPRA",
   description:
     "Traduction assermentée pour l'immigration : visa, titre de séjour, naturalisation, OFPRA, préfecture. Traducteurs experts, délais rapides. Devis gratuit.",
   alternates: {
@@ -190,7 +190,7 @@ export default function TraductionImmigrationPage() {
           <div className="flex items-center gap-3">
             <AlertCircle className="w-5 h-5 text-gold-600 shrink-0" />
             <p className="text-gold-800 text-sm">
-              <strong>Traduction assermentée obligatoire.</strong> La préfecture, l&apos;OFPRA et les
+              <strong>Traduction assermentée obligatoire.</strong>{" "}La préfecture, l&apos;OFPRA et les
               consulats exigent des traductions réalisées par un traducteur inscrit auprès de la
               Cour d&apos;appel — et non une simple traduction libre.
             </p>

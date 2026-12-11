@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction Assermentée pour Particuliers | Immigration, Diplômes, État Civil | ATJ",
+  title: "Traduction assermentée pour particuliers",
   description:
     "Traduction assermentée pour particuliers : actes d'état civil, diplômes étrangers, permis de conduire, dossiers d'immigration. Traducteurs experts, devis gratuit sous 2h.",
   alternates: {
@@ -278,17 +278,17 @@ export default function TraductionParticuliersPage() {
             <div className="grid lg:grid-cols-2 gap-10 items-center">
               <div>
                 <p className="text-xs font-semibold text-navy-400 uppercase tracking-wide mb-2">
-                  Tarifs particuliers
+                  Devis particuliers
                 </p>
                 <h2 className="text-2xl sm:text-3xl font-heading font-bold text-navy-900 mb-4">
-                  Des tarifs clairs, sans surprise
+                  Un prix clair, fixé avant la commande
                 </h2>
                 <p className="text-navy-600 leading-relaxed mb-2">
-                  À partir de <strong className="text-navy-900">45 € par page</strong> pour une
-                  traduction assermentée standard.
+                  Chaque traduction est chiffrée sur{" "}
+                  <strong className="text-navy-900">devis gratuit</strong>, à partir de votre document.
                 </p>
                 <p className="text-navy-500 text-sm italic mb-6">
-                  Selon la paire de langues et la complexité du document.
+                  Le prix dépend de la langue, de la longueur, de la complexité et du délai.
                 </p>
                 <ul className="space-y-2.5 mb-8">
                   {[
@@ -308,11 +308,11 @@ export default function TraductionParticuliersPage() {
                   href="/tarifs"
                   className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-700 font-semibold text-sm"
                 >
-                  Voir la grille tarifaire complète <ArrowRight className="w-4 h-4" />
+                  Comment est établi votre devis <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
               <div className="bg-navy-800 rounded-2xl p-8 text-center">
-                <p className="text-navy-300 text-sm mb-2">Obtenez votre tarif exact</p>
+                <p className="text-navy-300 text-sm mb-2">Obtenez votre prix exact</p>
                 <p className="text-white font-heading font-bold text-xl mb-6">
                   Devis gratuit sous 2h
                 </p>

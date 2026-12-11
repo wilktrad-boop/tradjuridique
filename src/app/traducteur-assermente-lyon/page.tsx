@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traducteur Assermenté Lyon | Traduction Officielle 69 | ATJ",
+  title: "Traducteur assermenté à Lyon : traduction officielle",
   description:
     "Traducteur assermenté à Lyon inscrit près la Cour d'appel de Lyon. Traduction officielle pour préfecture du Rhône, tribunal, OFPRA. Devis gratuit, délai 48h.",
   alternates: {
@@ -26,13 +26,13 @@ const features = [
     icon: Award,
     title: "Inscrits près la Cour d'appel de Lyon",
     description:
-      "Nos traducteurs lyonnais figurent sur la liste officielle des experts judiciaires de la Cour d'appel de Lyon, couvrant l'ensemble de la région Auvergne-Rhône-Alpes.",
+      "Nos traducteurs lyonnais figurent sur la liste officielle des experts judiciaires de la Cour d'appel de Lyon, dont le ressort couvre l'Ain, la Loire et le Rhône. Leurs traductions sont valables partout en France.",
   },
   {
     icon: Clock,
     title: "Livraison express",
     description:
-      "Réponse sous 2h, livraison numérique sous 24 à 48h. Service urgent disponible pour les dossiers pressés, sans surcoût sur les documents simples.",
+      "Réponse sous 2h, livraison numérique sous 24 à 48h. Service urgent disponible pour les dossiers pressés.",
   },
   {
     icon: Shield,

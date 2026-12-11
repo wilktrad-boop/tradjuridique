@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { FileCheck, ArrowRight, CheckCircle, Shield, Award, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction Certifiée Conforme | Documents Officiels",
+  title: "Traduction certifiée conforme : usages et devis",
   description:
     "Service de traduction certifiée conforme à l'original. Traduction de documents officiels avec attestation de conformité pour administrations et organismes. Devis gratuit.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr/traduction-certifiee" },
@@ -146,7 +146,7 @@ export default function TraductionCertifieePage() {
                   "Attestation de conformité du traducteur",
                   "Acceptée par la plupart des organismes",
                   "Réalisée par un traducteur professionnel",
-                  "Tarifs plus accessibles",
+                  "Souvent moins coûteuse qu'une traduction assermentée",
                   "Idéale pour universités et entreprises",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-2">

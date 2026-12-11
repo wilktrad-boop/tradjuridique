@@ -4,7 +4,7 @@ import { BlogCTA } from "@/components/BlogCTA";
 import { ArrowLeft, CheckCircle, AlertTriangle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction assermentée d'un relevé de notes : guide complet 2026",
+  title: "Traduction assermentée d'un relevé de notes : guide",
   description:
     "Comment faire traduire un relevé de notes par un traducteur assermenté ? Campus France, études à l'étranger, équivalences, prix et délais — tout ce qu'il faut savoir.",
   alternates: {
@@ -27,7 +27,7 @@ export default function Article() {
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
             Traduction assermentée d&apos;un relevé de notes : tout ce qu&apos;il faut savoir
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 9 avril 2026 · 7 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 7 min de lecture</p>
         </div>
       </section>
 
@@ -36,7 +36,7 @@ export default function Article() {
           <p className="text-lg text-navy-600 leading-relaxed">
             Étudier à l&apos;étranger, postuler dans une université internationale, demander la reconnaissance de son
             cursus en France ou accéder à certains postes dans des entreprises multinationales : dans tous ces cas,
-            la <strong>traduction officielle du relevé de notes</strong> est souvent indispensable. Mais attention —
+            la <strong>traduction officielle du relevé de notes</strong>{" "}est souvent indispensable. Mais attention —
             un relevé de notes n&apos;est pas un diplôme, et les règles qui s&apos;y appliquent sont spécifiques. Ce guide
             vous explique tout, sans jargon.
           </p>
@@ -48,7 +48,7 @@ export default function Article() {
           </p>
           <p className="text-navy-600 leading-relaxed">
             Le <strong>diplôme</strong> atteste que vous avez obtenu un titre (baccalauréat, licence, master, etc.).
-            Le <strong>relevé de notes</strong> (ou <em>transcript</em> en anglais) détaille les matières étudiées,
+            Le <strong>relevé de notes</strong> (ou <em>transcript</em>{" "}en anglais) détaille les matières étudiées,
             les coefficients et les notes obtenues sur l&apos;ensemble de la scolarité. Ce sont deux documents distincts,
             avec des fonctions différentes.
           </p>
@@ -94,7 +94,7 @@ export default function Article() {
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 flex gap-3 not-prose mb-6">
             <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
             <p className="text-amber-800 text-sm leading-relaxed">
-              <strong>Point critique :</strong> la traduction assermentée doit rester <em>strictement fidèle</em> au
+              <strong>Point critique :</strong> la traduction assermentée doit rester <em>strictement fidèle</em>{" "}au
               document original. Le traducteur n&apos;est pas autorisé à modifier, adapter ou convertir les
               informations qu&apos;il traduit.
             </p>
@@ -124,22 +124,22 @@ export default function Article() {
           </p>
           <ol className="space-y-3 text-navy-600 leading-relaxed">
             <li>
-              <strong>1. Obtenez votre relevé de notes officiel.</strong> Contactez le secrétariat pédagogique ou le
+              <strong>1. Obtenez votre relevé de notes officiel.</strong>{" "}Contactez le secrétariat pédagogique ou le
               bureau des examens de votre établissement. Demandez la version la plus complète, avec les intitulés
               de matières, les coefficients et les notes. Certains établissements délivrent déjà un document en
               anglais (&quot;transcript&quot;) — mais s&apos;il vous est demandé une traduction assermentée, c&apos;est la version
               française qui doit être traduite, pas l&apos;anglaise.
             </li>
             <li>
-              <strong>2. Envoyez-nous un scan lisible.</strong> Pas besoin d&apos;envoyer l&apos;original : une copie
+              <strong>2. Envoyez-nous un scan lisible.</strong>{" "}Pas besoin d&apos;envoyer l&apos;original : une copie
               numérique de bonne qualité suffit pour la traduction.
             </li>
             <li>
-              <strong>3. Recevez un devis gratuit.</strong> Nous vous indiquons le tarif exact et le délai de
+              <strong>3. Recevez un devis gratuit.</strong> Nous vous indiquons le prix exact et le délai de
               livraison, sans engagement.
             </li>
             <li>
-              <strong>4. Livraison par email et/ou courrier.</strong> La traduction assermentée vous est transmise
+              <strong>4. Livraison par email et/ou courrier.</strong>{" "}La traduction assermentée vous est transmise
               en PDF signé et cacheté. Si l&apos;administration exige un original papier, nous vous l&apos;envoyons par
               courrier.
             </li>
@@ -147,10 +147,9 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Prix et délais</h2>
           <p className="text-navy-600 leading-relaxed">
-            Le tarif d&apos;une traduction assermentée de relevé de notes dépend du nombre de pages et de la langue cible.
-            Pour un relevé standard (2 à 4 pages) vers l&apos;anglais, l&apos;espagnol, l&apos;italien ou l&apos;allemand, comptez entre{" "}
-            <strong>75 et 180 €</strong>. Pour des langues moins courantes (arabe, chinois, japonais, russe), le
-            tarif est légèrement plus élevé.
+            Le prix d&apos;une traduction assermentée de relevé de notes est établi <strong>sur devis</strong>. Il dépend
+            surtout du nombre de pages, de la densité des tableaux de notes, de la langue cible et du délai. Envoyez
+            tous vos relevés en une seule fois : le devis couvrira l&apos;ensemble du dossier.
           </p>
           <p className="text-navy-600 leading-relaxed">
             Le délai standard est de <strong>2 à 4 jours ouvrables</strong> selon la longueur du document. Un
@@ -160,8 +159,9 @@ export default function Article() {
           <div className="not-prose bg-navy-50 border border-navy-100 rounded-xl p-6 my-8">
             <p className="text-xs font-semibold text-navy-400 uppercase tracking-wide mb-3">À lire aussi — Documents académiques</p>
             <ul className="space-y-2">
-              <li><Link href="/blog/traduction-diplome-etranger" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Faire traduire un diplôme étranger : procédure et coût →</Link></li>
+              <li><Link href="/blog/traduction-diplome-etranger" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Faire traduire un diplôme étranger : procédure et délais →</Link></li>
               <li><Link href="/traduction-documents-officiels" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Tous nos services de traduction de documents officiels →</Link></li>
+              <li><Link href="/blog/traduction-assermentee-anglais" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée anglais-français →</Link></li>
             </ul>
           </div>
 
@@ -206,8 +206,8 @@ export default function Article() {
 
           <h3 className="text-lg font-semibold text-navy-800">Mon relevé de notes est très long. Le prix est-il calculé à la page ?</h3>
           <p className="text-navy-600 leading-relaxed">
-            Oui, la tarification est généralement calculée au nombre de pages du document original. Un relevé de
-            notes de 6 pages coûtera plus cher qu&apos;un relevé de 2 pages. Envoyez-nous votre document : nous vous
+            Le nombre de pages compte, tout comme la quantité de texte sur chacune : un relevé de 6 pages coûtera
+            plus cher qu&apos;un relevé de 2 pages. Envoyez-nous votre document : nous vous
             ferons un devis précis et gratuit avant tout engagement.
           </p>
 

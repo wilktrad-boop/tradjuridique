@@ -4,7 +4,7 @@ import { BlogCTA } from "@/components/BlogCTA";
 import { ArrowLeft, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Faire traduire un diplôme étranger : procédure et coût",
+  title: "Faire traduire un diplôme étranger : procédure, délais",
   description:
     "Guide complet pour la traduction assermentée de diplômes étrangers en France : procédure, équivalences, prix, délais et organismes compétents.",
   alternates: {
@@ -22,16 +22,16 @@ export default function Article() {
           </Link>
           <span className="px-3 py-1 bg-gold-500/10 text-gold-300 text-xs font-semibold rounded-full">Guide</span>
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
-            Faire traduire un diplôme étranger : procédure et coût
+            Faire traduire un diplôme étranger : procédure et délais
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 25 février 2026 · 6 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 6 min de lecture</p>
         </div>
       </section>
 
       <section className="py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 prose prose-navy max-w-none">
           <p className="text-lg text-navy-600 leading-relaxed">
-            Vous avez obtenu un <strong>diplôme à l&apos;étranger</strong> et souhaitez le faire valoir en France ? La traduction assermentée de vos diplômes et relevés de notes est une étape incontournable pour de nombreuses démarches : poursuite d&apos;études, recherche d&apos;emploi, demande d&apos;équivalence ou naturalisation.
+            Vous avez obtenu un <strong>diplôme à l&apos;étranger</strong>{" "}et souhaitez le faire valoir en France ? La traduction assermentée de vos diplômes et relevés de notes est une étape incontournable pour de nombreuses démarches : poursuite d&apos;études, recherche d&apos;emploi, demande d&apos;équivalence ou naturalisation.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Quand faut-il traduire un diplôme étranger ?</h2>
@@ -53,7 +53,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Traduction et équivalence : ne pas confondre</h2>
           <p className="text-navy-600 leading-relaxed">
-            La <strong>traduction assermentée</strong> du diplôme est différente de l&apos;<strong>attestation de comparabilité</strong> (anciennement &laquo; équivalence &raquo;) délivrée par le centre ENIC-NARIC France. La traduction rend le document compréhensible en français ; l&apos;attestation de comparabilité évalue le niveau du diplôme dans le système français.
+            La <strong>traduction assermentée</strong>{" "}du diplôme est différente de l&apos;<strong>attestation de comparabilité</strong>{" "}(anciennement &laquo; équivalence &raquo;) délivrée par le centre ENIC-NARIC France. La traduction rend le document compréhensible en français ; l&apos;attestation de comparabilité évalue le niveau du diplôme dans le système français.
           </p>
           <p className="text-navy-600 leading-relaxed">
             Pour obtenir l&apos;attestation de comparabilité, vous devrez fournir la traduction assermentée de votre diplôme. Les deux démarches sont donc complémentaires.
@@ -66,7 +66,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Prix et délais</h2>
           <p className="text-navy-600 leading-relaxed">
-            Le coût de la traduction assermentée d&apos;un diplôme varie entre <strong>53 et 83€</strong> selon la langue et la complexité du document. Les relevés de notes sont facturés en fonction du nombre de pages. Comptez 2 à 3 jours ouvrables en délai standard.
+            Le prix de la traduction assermentée d&apos;un diplôme est établi <strong>sur devis</strong>, selon la langue et la complexité du document. Les relevés de notes et programmes de formation sont chiffrés selon leur longueur. Comptez 2 à 3 jours ouvrables en délai standard.
           </p>
 
           <div className="not-prose bg-navy-50 border border-navy-100 rounded-xl p-6 my-8">
@@ -74,6 +74,8 @@ export default function Article() {
             <ul className="space-y-2">
               <li><Link href="/blog/traduction-assermentee-releve-de-notes" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée d&apos;un relevé de notes →</Link></li>
               <li><Link href="/traduction-documents-officiels" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Tous nos services de traduction de documents officiels →</Link></li>
+              <li><Link href="/traduction-particuliers" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée pour les particuliers →</Link></li>
+              <li><Link href="/blog/traduction-assermentee-anglais" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée anglais-français →</Link></li>
             </ul>
           </div>
 

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Globe, ArrowRight, CheckCircle, Clock, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Langues de Traduction Juridique | 30+ Combinaisons Linguistiques | ATJ",
+  title: "Traduction juridique et assermentée en 30+ langues",
   description:
     "Traduction juridique assermentée en plus de 30 langues : anglais, espagnol, allemand, arabe, chinois, russe, portugais, italien et bien plus. Traducteurs inscrits à la Cour d'appel. Devis gratuit.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr/langues" },
@@ -344,7 +344,7 @@ export default function LanguesPage() {
               href="/tarifs"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-navy-800 hover:bg-navy-700 text-white font-semibold rounded-lg transition-all"
             >
-              Voir les tarifs
+              Comprendre le prix
             </Link>
           </div>
         </div>

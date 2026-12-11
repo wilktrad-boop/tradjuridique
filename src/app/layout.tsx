@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.agence-traduction-juridique.fr"),
   title: {
     default: "ATJ - Agence de Traduction Juridique | Traducteurs Assermentés",
-    template: "%s | ATJ - Agence de Traduction Juridique",
+    template: "%s | ATJ",
   },
   description:
     "ATJ, votre agence de traduction juridique spécialisée. Traducteurs assermentés, traductions certifiées conformes de documents officiels, contrats et actes juridiques en plus de 30 langues.",

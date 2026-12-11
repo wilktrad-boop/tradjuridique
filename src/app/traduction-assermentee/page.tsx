@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction Assermentée | Traducteur Assermenté près la Cour d'appel",
+  title: "Traduction assermentée de documents officiels",
   description:
     "Service de traduction assermentée par des traducteurs inscrits auprès de la Cour d'appel. Traduction à valeur légale pour vos démarches administratives et judiciaires. Devis gratuit.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr/traduction-assermentee" },
@@ -168,7 +168,7 @@ export default function TraductionAssermenteePage() {
           <div className="flex items-center gap-3">
             <AlertCircle className="w-5 h-5 text-gold-600 shrink-0" />
             <p className="text-gold-800 text-sm">
-              <strong>Qu&apos;est-ce qu&apos;une traduction assermentée ?</strong> C&apos;est une traduction
+              <strong>Qu&apos;est-ce qu&apos;une traduction assermentée ?</strong>{" "}C&apos;est une traduction
               réalisée par un traducteur inscrit sur la liste officielle des experts judiciaires
               de la Cour d&apos;appel, portant son cachet et sa signature, lui conférant une valeur
               légale.
@@ -281,7 +281,7 @@ export default function TraductionAssermenteePage() {
               },
               {
                 q: "Combien coûte une traduction assermentée ?",
-                a: "Le prix dépend de la langue, du volume et de la complexité du document. Nous proposons des tarifs compétitifs à partir de 45€ par page. Demandez un devis gratuit pour connaître le prix exact.",
+                a: "Le prix est établi sur devis : il dépend de la langue, du volume, de la complexité du document et du délai. Envoyez-nous votre document pour recevoir un devis gratuit et un prix ferme.",
               },
             ].map((faq) => (
               <div key={faq.q} className="bg-navy-700/50 rounded-xl p-6 border border-navy-600/30">
@@ -310,7 +310,7 @@ export default function TraductionAssermenteePage() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { href: "/blog/difference-traduction-assermentee-certifiee", title: "Assermentée ou certifiée : quelle différence ?", desc: "Comprendre les deux types de traduction pour choisir le bon service." },
-              { href: "/blog/prix-traduction-assermentee", title: "Prix d'une traduction assermentée en 2026", desc: "Tarifs moyens par document et par langue, facteurs qui influencent le coût." },
+              { href: "/blog/prix-traduction-assermentee", title: "Prix d'une traduction assermentée", desc: "Ce qui fait varier le devis selon le document, la langue et le délai." },
               { href: "/blog/traducteur-assermente-cour-appel-liste", title: "Comment trouver un traducteur assermenté ?", desc: "Listes officielles, vérifications et critères de choix." },
               { href: "/traducteur-assermente-paris", title: "Traducteur assermenté à Paris", desc: "Service local en Île-de-France, délais express, accepté par toutes les préfectures." },
               { href: "/traduction-immigration", title: "Traduction pour l'immigration", desc: "Visa, titre de séjour, OFPRA, naturalisation : tous vos documents d'immigration." },

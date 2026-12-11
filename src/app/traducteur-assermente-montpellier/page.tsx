@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traducteur Assermenté Montpellier | Traduction Officielle 34 | ATJ",
+  title: "Traducteur assermenté à Montpellier (34)",
   description:
     "Traducteur assermenté à Montpellier inscrit près la Cour d'appel de Montpellier. Traduction officielle pour préfecture de l'Hérault, tribunal, OFPRA. Devis gratuit.",
   alternates: {
@@ -27,7 +27,7 @@ const features = [
     icon: Award,
     title: "Inscrits près la Cour d'appel de Montpellier",
     description:
-      "Nos traducteurs montpelliérains figurent sur la liste officielle des experts judiciaires de la Cour d'appel de Montpellier, couvrant toute la région Occitanie Est.",
+      "Nos traducteurs montpelliérains figurent sur la liste officielle des experts judiciaires de la Cour d'appel de Montpellier, dont le ressort couvre l'Aude, l'Aveyron, l'Hérault et les Pyrénées-Orientales. Leurs traductions sont valables partout en France.",
   },
   {
     icon: Clock,

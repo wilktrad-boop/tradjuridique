@@ -18,7 +18,7 @@ import { HeroForm } from "@/components/HeroForm";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "ATJ - Agence de Traduction Juridique | Traducteurs Assermentés Paris",
+  title: "Agence de traduction juridique et assermentée à Paris | ATJ",
   description:
     "ATJ, agence de traduction juridique à Paris. Traducteurs assermentés près la Cour d'appel. Traduction certifiée de contrats, actes notariés, documents officiels en 30+ langues. Devis gratuit.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr" },
@@ -132,7 +132,6 @@ export default function HomePage() {
               "Traduction assermentée",
               "Traduction certifiée",
             ],
-            priceRange: "€€",
             aggregateRating: {
               "@type": "AggregateRating",
               ratingValue: "4.9",
@@ -149,7 +148,7 @@ export default function HomePage() {
             "@type": "FAQPage",
             mainEntity: [
               { "@type": "Question", name: "Quelle est la différence entre traduction assermentée et certifiée ?", acceptedAnswer: { "@type": "Answer", text: "La traduction assermentée est réalisée par un traducteur inscrit sur la liste des experts judiciaires d'une Cour d'appel et obligatoire pour les administrations françaises. La traduction certifiée est une attestation de conformité, suffisante pour des usages privés ou certains organismes étrangers." } },
-              { "@type": "Question", name: "Combien coûte une traduction assermentée ?", acceptedAnswer: { "@type": "Answer", text: "Chez ATJ, les tarifs démarrent à 55 € par page pour un délai standard de 5 jours. Un devis gratuit est disponible en ligne sous 2 heures." } },
+              { "@type": "Question", name: "Combien coûte une traduction assermentée ?", acceptedAnswer: { "@type": "Answer", text: "Le prix est établi sur devis : il dépend de la langue, du type de document, du volume et du délai. Un devis gratuit est disponible en ligne sous 2 heures." } },
               { "@type": "Question", name: "Quel est le délai pour obtenir une traduction assermentée ?", acceptedAnswer: { "@type": "Answer", text: "Le délai standard est de 5 jours ouvrables. Un service express en 48 h et un service urgent en 24 h sont également disponibles." } },
               { "@type": "Question", name: "Mes documents sont-ils traités de manière confidentielle ?", acceptedAnswer: { "@type": "Answer", text: "Oui. Tous les documents sont traités avec une confidentialité stricte, ne sont jamais partagés avec des tiers et sont supprimés après livraison." } },
               { "@type": "Question", name: "Faut-il envoyer les documents originaux ?", acceptedAnswer: { "@type": "Answer", text: "Non, dans la plupart des cas. Une copie numérique (scan ou photo) suffit. Les originaux ne sont nécessaires que si l'administration destinataire l'exige." } },
@@ -199,7 +198,7 @@ export default function HomePage() {
                   href="/tarifs"
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-navy-500 text-white hover:bg-navy-700 font-semibold rounded-lg transition-colors"
                 >
-                  Voir nos tarifs
+                  Comprendre le prix
                 </Link>
               </div>
             </div>
@@ -286,12 +285,15 @@ export default function HomePage() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { href: "/traduction-immigration", label: "Particuliers", title: "Démarches d'immigration", desc: "Visa, titre de séjour, naturalisation, OFPRA, préfecture. Toutes vos traductions pour les démarches administratives." },
-              { href: "/traduction-juridique-cabinets", label: "Professionnels du droit", title: "Cabinets d'avocats & notaires", desc: "Confidentialité absolue, délais prioritaires, interlocuteur dédié et tarifs volume pour les professionnels du droit." },
-              { href: "/traduction-entreprise", label: "Entreprises", title: "Entreprises & organisations", desc: "Contrats internationaux, RH, conformité, propriété intellectuelle. Tarifs dégressifs et glossaires maison." },
+              { href: "/traduction-particuliers", label: "Particuliers", title: "Documents personnels", desc: "Actes d'état civil, diplômes, permis, jugements : la traduction assermentée de vos documents, du devis à la livraison." },
+              { href: "/traduction-immigration", label: "Immigration", title: "Démarches d'immigration", desc: "Visa, titre de séjour, naturalisation, OFPRA, préfecture. Toutes vos traductions pour les démarches administratives." },
+              { href: "/traduction-juridique-cabinets", label: "Professionnels du droit", title: "Cabinets d'avocats & notaires", desc: "Confidentialité absolue, délais prioritaires, interlocuteur dédié et devis sur mesure pour les professionnels du droit." },
+              { href: "/traduction-entreprise", label: "Entreprises", title: "Entreprises & organisations", desc: "Contrats internationaux, RH, conformité, propriété intellectuelle. Devis adapté aux volumes et glossaires maison." },
               { href: "/apostille", label: "International", title: "Apostille & légalisation", desc: "Faire reconnaître un document officiel à l'étranger : comprendre l'apostille et la combiner avec une traduction." },
               { href: "/traducteur-assermente-paris", label: "Local", title: "Traducteur assermenté à Paris", desc: "Inscrits près la Cour d'appel de Paris, acceptés par toutes les préfectures d'Île-de-France." },
-              { href: "/faq", label: "Aide", title: "Questions fréquentes", desc: "Tarifs, délais, valeur légale, documents acceptés… toutes les réponses à vos questions sur la traduction assermentée." },
+              { href: "/langues", label: "Langues", title: "Plus de 30 langues", desc: "Anglais, espagnol, portugais, arabe, chinois, russe… Consultez les langues couvertes par nos traducteurs." },
+              { href: "/blog", label: "Guides", title: "Nos guides pratiques", desc: "Acte de naissance, permis, diplôme, mariage : les démarches expliquées document par document." },
+              { href: "/faq", label: "Aide", title: "Questions fréquentes", desc: "Devis, délais, valeur légale, documents acceptés… toutes les réponses à vos questions sur la traduction assermentée." },
             ].map((item) => (
               <Link
                 key={item.href}
@@ -507,7 +509,7 @@ export default function HomePage() {
             {[
               { href: "/blog/difference-traduction-assermentee-certifiee", cat: "Guide", title: "Assermentée ou certifiée : quelle différence ?", desc: "Comprendre les deux types de traduction pour ne pas se tromper de service." },
               { href: "/blog/traducteur-assermente-cour-appel-liste", cat: "Guide", title: "Listes officielles des traducteurs assermentés", desc: "Comment trouver et vérifier un traducteur inscrit auprès d'une Cour d'appel." },
-              { href: "/blog/prix-traduction-assermentee", cat: "Tarifs", title: "Prix d'une traduction assermentée", desc: "Tarifs moyens par type de document et par langue en 2026." },
+              { href: "/blog/prix-traduction-assermentee", cat: "Prix", title: "Prix d'une traduction assermentée", desc: "Ce qui fait varier le devis et comment comparer deux propositions." },
             ].map((article) => (
               <Link
                 key={article.href}
@@ -542,7 +544,7 @@ export default function HomePage() {
           <div className="space-y-3">
             {([
               { q: "Quelle est la différence entre traduction assermentée et certifiée ?", a: "La traduction assermentée est réalisée par un traducteur inscrit sur la liste des experts judiciaires d'une Cour d'appel et obligatoire pour les administrations françaises (préfecture, OFPRA, tribunal). La traduction certifiée est une traduction accompagnée d'une attestation de conformité, suffisante pour des usages privés ou certains organismes étrangers." },
-              { q: "Combien coûte une traduction assermentée ?", a: "Le tarif varie selon la langue, le type de document et le délai. Chez ATJ, nos tarifs démarrent à 55 € par page pour un délai standard de 5 jours. Un devis gratuit et précis est disponible en ligne sous 2 heures." },
+              { q: "Combien coûte une traduction assermentée ?", a: "Le prix est établi sur devis : il dépend de la langue, du type de document, du volume et du délai. Un devis gratuit et précis est disponible en ligne sous 2 heures." },
               { q: "Quel est le délai pour obtenir une traduction assermentée ?", a: "Le délai standard est de 5 jours ouvrables. Nous proposons aussi un service express en 48 h et un service urgent en 24 h pour les démarches prioritaires." },
               { q: "Mes documents sont-ils traités de manière confidentielle ?", a: "Oui. Tous vos documents sont traités avec une confidentialité stricte. Ils ne sont jamais partagés avec des tiers et sont supprimés après livraison de la traduction." },
               { q: "Faut-il envoyer les documents originaux ?", a: "Non, dans la plupart des cas. Une copie numérique (scan ou photo) suffit pour réaliser la traduction. Les originaux ne sont nécessaires que si l'administration destinataire l'exige explicitement." },

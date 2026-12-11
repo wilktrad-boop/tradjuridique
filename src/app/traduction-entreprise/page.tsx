@@ -15,9 +15,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction Juridique pour Entreprises | Contrats, RH, Conformité | ATJ",
+  title: "Traduction juridique pour entreprises : contrats, RH",
   description:
-    "Service de traduction juridique pour entreprises : contrats internationaux, documents RH, conformité réglementaire, appels d'offres. Traducteurs assermentés, tarifs volume.",
+    "Service de traduction juridique pour entreprises : contrats internationaux, documents RH, conformité réglementaire, appels d'offres. Traducteurs assermentés, devis gratuit.",
   alternates: {
     canonical: "https://www.agence-traduction-juridique.fr/traduction-entreprise",
   },
@@ -50,7 +50,7 @@ const features = [
   },
   {
     icon: TrendingUp,
-    title: "Tarifs volume dégressifs",
+    title: "Devis adapté aux volumes",
     description:
       "Conditions préférentielles pour les contrats-cadres et volumes récurrents. Facturation mensuelle consolidée disponible pour les grandes entreprises.",
   },
@@ -136,7 +136,7 @@ const steps = [
     step: "02",
     title: "Devis et planning",
     description:
-      "Recevez un devis détaillé avec un planning de livraison en phases si nécessaire. Pour les clients récurrents, un tarif préférentiel est appliqué dès la première commande.",
+      "Recevez un devis détaillé avec un planning de livraison en phases si nécessaire. Pour les clients récurrents, des conditions préférentielles s'appliquent dès la première commande.",
   },
   {
     step: "03",
@@ -167,7 +167,7 @@ export default function TraductionEntreprisePage() {
               name: "ATJ - Agence de Traduction Juridique",
             },
             description:
-              "Service de traduction juridique pour entreprises : contrats internationaux, RH, conformité, propriété intellectuelle. Tarifs volume et interlocuteur dédié.",
+              "Service de traduction juridique pour entreprises : contrats internationaux, RH, conformité, propriété intellectuelle. Devis sur mesure et interlocuteur dédié.",
             areaServed: "FR",
             serviceType: "Traduction juridique entreprise",
           }),
@@ -315,15 +315,15 @@ export default function TraductionEntreprisePage() {
           <div className="bg-white rounded-2xl p-8 lg:p-12 border border-navy-100 shadow-sm grid lg:grid-cols-2 gap-10 items-center">
             <div>
               <p className="text-xs font-semibold text-navy-400 uppercase tracking-wide mb-2">
-                Tarification entreprise
+                Devis entreprise
               </p>
               <h2 className="text-2xl sm:text-3xl font-heading font-bold text-navy-900 mb-4">
-                Des tarifs adaptés à vos volumes
+                Un devis adapté à vos volumes
               </h2>
               <p className="text-navy-600 leading-relaxed mb-6">
-                À partir de <strong className="text-navy-900">45 € par page</strong> pour les
-                traductions standard. Tarifs dégressifs dès 20 pages. Contrats-cadres annuels
-                disponibles pour les entreprises avec besoins récurrents.
+                Chaque projet fait l&apos;objet d&apos;un{" "}
+                <strong className="text-navy-900">devis gratuit</strong>, établi selon les langues, le
+                volume et les délais. Contrats-cadres annuels disponibles pour les entreprises avec besoins récurrents.
               </p>
               <ul className="space-y-2.5 mb-8">
                 {[
@@ -342,7 +342,7 @@ export default function TraductionEntreprisePage() {
                 href="/tarifs"
                 className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-700 font-semibold text-sm"
               >
-                Voir la grille tarifaire complète <ArrowRight className="w-4 h-4" />
+                Comment est établi votre devis <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
             <div className="bg-navy-800 rounded-2xl p-8 text-center">

@@ -4,7 +4,7 @@ import { BlogCTA } from "@/components/BlogCTA";
 import { ArrowLeft, CheckCircle, AlertTriangle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction assermentée d'un acte de mariage : guide complet 2026",
+  title: "Traduction assermentée d'un acte de mariage : guide",
   description:
     "Tout savoir sur la traduction assermentée d'un acte de mariage : cas d'usage, quelle version fournir, prix, délais, apostille et FAQ complète.",
   alternates: {
@@ -27,14 +27,14 @@ export default function Article() {
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
             Traduction assermentée d&apos;un acte de mariage : tout ce qu&apos;il faut savoir
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 9 avril 2026 · 7 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 7 min de lecture</p>
         </div>
       </section>
 
       <section className="py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 prose prose-navy max-w-none">
           <p className="text-lg text-navy-600 leading-relaxed">
-            L&apos;<strong>acte de mariage</strong> fait partie des documents d&apos;état civil les plus fréquemment soumis à
+            L&apos;<strong>acte de mariage</strong>{" "}fait partie des documents d&apos;état civil les plus fréquemment soumis à
             une traduction assermentée. Mariage mixte, regroupement familial, naturalisation, déménagement à
             l&apos;étranger ou succession internationale : les situations qui l&apos;imposent sont nombreuses et souvent
             urgentes. Ce guide vous explique exactement ce dont vous avez besoin — sans vous faire perdre de temps.
@@ -71,7 +71,7 @@ export default function Article() {
           <p className="text-navy-600 leading-relaxed">
             <strong>Cas 1 — Vous êtes marié en France et vous avez besoin de faire reconnaître ce mariage à l&apos;étranger.</strong>{" "}
             Votre acte de mariage français doit être traduit par un traducteur assermenté dans la langue du pays
-            destinataire. Selon le pays, une apostille de la Cour d&apos;appel compétente peut également être nécessaire
+            destinataire. Selon le pays, une apostille délivrée par les notaires peut également être nécessaire
             (voir plus bas).
           </p>
           <p className="text-navy-600 leading-relaxed">
@@ -88,7 +88,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Quelle version de l&apos;acte de mariage faut-il fournir ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            En France, l&apos;acte de mariage existe en deux versions : la <strong>copie intégrale</strong> et
+            En France, l&apos;acte de mariage existe en deux versions : la <strong>copie intégrale</strong>{" "}et
             l&apos;<strong>extrait avec ou sans filiation</strong>. La grande majorité des administrations — préfectures,
             consulats, notaires — exigent la <strong>copie intégrale</strong>, qui reprend toutes les mentions en marge
             (divorce, séparation de corps, changement de régime matrimonial, etc.).
@@ -101,7 +101,7 @@ export default function Article() {
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 flex gap-3 not-prose my-6">
             <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
             <p className="text-amber-800 text-sm leading-relaxed">
-              <strong>Fraîcheur du document :</strong> certaines administrations exigent un acte de mariage datant de
+              <strong>Fraîcheur du document :</strong>{" "}certaines administrations exigent un acte de mariage datant de
               moins de 3 à 6 mois. Vérifiez ce délai avant de demander l&apos;acte en mairie — si l&apos;acte est trop
               ancien, vous devrez en redemander un et refaire la traduction.
             </p>
@@ -113,7 +113,7 @@ export default function Article() {
           </p>
           <ol className="space-y-3 text-navy-600 leading-relaxed">
             <li>
-              <strong>1. Envoi du document.</strong> Transmettez une copie scannée ou une photo lisible de votre acte
+              <strong>1. Envoi du document.</strong>{" "}Transmettez une copie scannée ou une photo lisible de votre acte
               de mariage. Pas besoin d&apos;envoyer l&apos;original à ce stade.
             </li>
             <li>
@@ -126,17 +126,17 @@ export default function Article() {
               Il appose son cachet officiel et sa signature, qui confèrent à la traduction sa valeur légale.
             </li>
             <li>
-              <strong>4. Livraison.</strong> Vous recevez la traduction en PDF par email, et par courrier postal si
+              <strong>4. Livraison.</strong>{" "}Vous recevez la traduction en PDF par email, et par courrier postal si
               l&apos;original papier est requis.
             </li>
           </ol>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Prix d&apos;une traduction assermentée d&apos;acte de mariage</h2>
           <p className="text-navy-600 leading-relaxed">
-            Le tarif dépend de la longueur du document et de la langue. Pour un acte de mariage standard (1 à 2 pages),
-            comptez entre <strong>60 et 120 €</strong> selon la combinaison linguistique. Les langues rares (arabe,
-            chinois, japonais, russe) sont facturées légèrement plus cher que les langues européennes courantes
-            (anglais, espagnol, italien, portugais, allemand).
+            Le prix est établi <strong>sur devis</strong>. Il dépend de la langue, de la longueur de l&apos;acte (extrait
+            ou copie intégrale), du nombre de mentions marginales et du délai souhaité. Les langues pour lesquelles les
+            traducteurs assermentés sont peu nombreux reviennent en général plus cher que les langues européennes
+            courantes (anglais, espagnol, italien, portugais, allemand).
           </p>
           <p className="text-navy-600 leading-relaxed">
             Le délai standard est de <strong>2 à 3 jours ouvrables</strong>. Une option express sous 24h est
@@ -146,15 +146,15 @@ export default function Article() {
           <h2 className="text-2xl font-heading font-bold text-navy-900">Faut-il une apostille en plus de la traduction ?</h2>
           <p className="text-navy-600 leading-relaxed">
             L&apos;apostille et la traduction assermentée sont deux démarches distinctes et complémentaires. L&apos;apostille
-            est un cachet officiel apposé par le greffe de la Cour d&apos;appel sur l&apos;<em>original</em> du document ; elle
+            est un cachet officiel apposé, en France, par les notaires sur l&apos;<em>original</em>{" "}du document ; elle
             certifie l&apos;authenticité de la signature de l&apos;officier d&apos;état civil. La traduction assermentée, elle,
             certifie la fidélité de la traduction au document original.
           </p>
           <p className="text-navy-600 leading-relaxed">
-            Si le pays destinataire est signataire de la{" "}
-            <strong>Convention de La Haye de 1961</strong> (ce qui couvre la quasi-totalité des pays), l&apos;apostille
-            suffit à attester l&apos;authenticité du document. Pour les pays non signataires (certains pays d&apos;Afrique ou
-            d&apos;Asie du Sud-Est), une légalisation consulaire peut être requise à la place.
+            Si le pays destinataire est partie à la{" "}
+            <strong>Convention de La Haye de 1961</strong>{" "}(130 parties), l&apos;apostille suffit à attester
+            l&apos;authenticité du document. Pour les autres pays, une légalisation peut être requise à la place. Dans
+            l&apos;Union européenne, les actes d&apos;état civil circulent sans apostille.
           </p>
           <p className="text-navy-600 leading-relaxed">
             Demandez systématiquement à l&apos;administration destinataire si elle exige l&apos;apostille, la traduction, ou les
@@ -167,6 +167,7 @@ export default function Article() {
               <li><Link href="/blog/traduction-acte-de-naissance" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée d&apos;un acte de naissance →</Link></li>
               <li><Link href="/blog/apostille-traduction-assermentee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Apostille et traduction assermentée : guide pratique →</Link></li>
               <li><Link href="/traduction-documents-officiels" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Tous nos services de traduction de documents officiels →</Link></li>
+              <li><Link href="/traduction-particuliers" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée pour les particuliers →</Link></li>
             </ul>
           </div>
 
@@ -209,7 +210,7 @@ export default function Article() {
           <h3 className="text-lg font-semibold text-navy-800">Quelle est la durée de validité d&apos;une traduction assermentée d&apos;acte de mariage ?</h3>
           <p className="text-navy-600 leading-relaxed">
             La traduction assermentée elle-même n&apos;a pas de date d&apos;expiration. En revanche, certaines administrations
-            exigent que <em>l&apos;acte original</em> soit récent (3 à 6 mois). Si vous devez renouveler l&apos;acte, la
+            exigent que <em>l&apos;acte original</em>{" "}soit récent (3 à 6 mois). Si vous devez renouveler l&apos;acte, la
             traduction devra l&apos;être aussi. Conservez toujours votre traduction : elle peut vous resservir pour des
             démarches ultérieures si l&apos;acte original reste le même.
           </p>

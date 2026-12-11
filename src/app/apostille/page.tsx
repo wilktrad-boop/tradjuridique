@@ -13,9 +13,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Apostille et Traduction Assermentée | Légalisation de Documents | ATJ",
+  title: "Apostille et traduction assermentée de vos documents",
   description:
-    "Tout comprendre sur l'apostille : quand en avez-vous besoin, comment l'obtenir, et comment la combiner avec une traduction assermentée. Guide complet ATJ.",
+    "Apostille : délivrée par les notaires depuis mai 2025. Quand en avez-vous besoin, comment l'obtenir et comment la combiner avec une traduction assermentée.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr/apostille" },
 };
 
@@ -30,7 +30,7 @@ const steps = [
     step: "02",
     title: "Faites apposer l'apostille",
     description:
-      "Déposez votre document auprès du Parquet du Tribunal judiciaire ou de la Cour d'appel compétente selon le type de document. L'apostille est apposée en quelques jours.",
+      "Faites votre demande auprès du notariat, en ligne ou au guichet d'un des 15 centres régionaux. Le délai normal est de 3 jours ouvrés.",
   },
   {
     step: "03",
@@ -134,8 +134,8 @@ export default function ApostillePage() {
             <AlertCircle className="w-5 h-5 text-gold-600 shrink-0" />
             <p className="text-gold-800 text-sm">
               <strong>ATJ ne délivre pas l&apos;apostille</strong> — celle-ci est apposée par les
-              autorités françaises. En revanche, nous réalisons la{" "}
-              <strong>traduction assermentée</strong> qui l&apos;accompagne obligatoirement dans la
+              notaires. En revanche, nous réalisons la{" "}
+              <strong>traduction assermentée</strong>{" "}qui l&apos;accompagne obligatoirement dans la
               plupart des pays.
             </p>
           </div>
@@ -158,10 +158,12 @@ export default function ApostillePage() {
                   autre État signataire, sans autre légalisation consulaire.
                 </p>
                 <p>
-                  En France, l&apos;apostille est apposée par le <strong className="text-navy-800">
-                  Parquet du Tribunal judiciaire</strong> (pour les actes d&apos;état civil) ou par la{" "}
-                  <strong className="text-navy-800">Cour d&apos;appel</strong> (pour les décisions de
-                  justice), selon la nature du document.
+                  En France, l&apos;apostille est délivrée par les{" "}
+                  <strong className="text-navy-800">notaires depuis le 1er mai 2025</strong>, quel que
+                  soit le type d&apos;acte public. Les Cours d&apos;appel ne s&apos;en chargent plus. Voir la{" "}
+                  <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1400" target="_blank" rel="noopener" className="text-gold-600 hover:underline">
+                    fiche officielle de Service-Public
+                  </a>.
                 </p>
                 <p>
                   Elle ne remplace pas la traduction : le pays destinataire exige généralement que
@@ -180,7 +182,7 @@ export default function ApostillePage() {
                 {
                   icon: Globe,
                   title: "Où est-elle reconnue ?",
-                  desc: "Dans les 125 pays signataires de la Convention de La Haye, dont la quasi-totalité des pays européens, les États-Unis, le Brésil, la Turquie, le Maroc et de nombreux autres.",
+                  desc: "Dans les 130 parties à la Convention de La Haye, dont la quasi-totalité des pays européens, les États-Unis, le Brésil, la Turquie, le Maroc et de nombreux autres.",
                 },
                 {
                   icon: FileCheck,
@@ -190,7 +192,7 @@ export default function ApostillePage() {
                 {
                   icon: Clock,
                   title: "Délai d'obtention",
-                  desc: "L'apostille est généralement délivrée sous 8 à 15 jours ouvrables par les autorités françaises compétentes. Des délais express peuvent exister selon les juridictions.",
+                  desc: "Le délai normal est de 3 jours ouvrés, et le délai rapide de 24 heures. Prévoyez une marge si la signature du document n'est pas encore enregistrée dans la base nationale.",
                 },
               ].map((item) => (
                 <div key={item.title} className="flex gap-5 bg-navy-50 rounded-2xl p-6">
@@ -260,12 +262,12 @@ export default function ApostillePage() {
             {/* Pays */}
             <div>
               <h2 className="text-2xl sm:text-3xl font-heading font-bold text-navy-900 mb-8">
-                Pays signataires (sélection)
+                Pays parties à la convention (sélection)
               </h2>
               <p className="text-navy-600 text-sm leading-relaxed mb-6">
-                Les 125 pays signataires de la Convention de La Haye reconnaissent l&apos;apostille
-                française. Pour les pays <strong>non signataires</strong>, une légalisation
-                consulaire reste nécessaire — contactez-nous pour être orienté.
+                La Convention de La Haye compte 130 parties. Pour les <strong>autres pays</strong>,
+                une légalisation reste en général nécessaire. Dans l&apos;Union européenne, les actes
+                d&apos;état civil circulent sans apostille.
               </p>
               <div className="grid grid-cols-2 gap-2.5">
                 {countries.map((country) => (
@@ -278,7 +280,7 @@ export default function ApostillePage() {
                   </div>
                 ))}
               </div>
-              <p className="text-navy-400 text-xs mt-4">Et 105 autres pays signataires.</p>
+              <p className="text-navy-400 text-xs mt-4">Liste non exhaustive. L&apos;Algérie a rejoint la convention en juillet 2026.</p>
             </div>
           </div>
         </div>
@@ -298,15 +300,15 @@ export default function ApostillePage() {
               },
               {
                 q: "L'apostille est-elle obligatoire pour tous les pays ?",
-                a: "Non. L'apostille est requise pour les 125 pays signataires de la Convention de La Haye. Pour les pays non signataires (certains pays africains, asiatiques ou du Moyen-Orient), une légalisation consulaire distincte est nécessaire. Certains accords bilatéraux peuvent aussi dispenser de l'apostille.",
+                a: "Non. Elle concerne les pays parties à la Convention de La Haye. Dans l'Union européenne, les actes d'état civil en sont dispensés. Pour les pays hors convention, une légalisation par le notariat puis par le consulat est en général nécessaire. Certains accords bilatéraux dispensent de toute formalité.",
               },
               {
                 q: "Où faire apostiller un acte de naissance français ?",
-                a: "Pour un acte de naissance délivré par une mairie française, il faut déposer la demande au Parquet du Tribunal judiciaire du lieu de naissance ou au Bureau des Apostilles du Ministère de la Justice si vous êtes né à Paris.",
+                a: "Auprès du notariat, en ligne ou au guichet d'un des 15 centres régionaux, quel que soit votre lieu de naissance. Si l'acte est destiné à un pays de l'Union européenne, l'apostille n'est pas nécessaire.",
               },
               {
                 q: "Combien coûte une apostille en France ?",
-                a: "L'apostille est gratuite lorsqu'elle est apposée par les autorités françaises (tribunaux, parquets). Seuls d'éventuels frais d'envoi postal peuvent s'appliquer. La traduction assermentée qui l'accompagne est facturée séparément selon nos tarifs.",
+                a: "Pour un particulier, la redevance officielle est de 10 € HT par acte en délai normal et de 20 € HT en délai rapide, jusqu'à 3 actes. La traduction assermentée est facturée séparément, sur devis.",
               },
             ].map((faq) => (
               <div key={faq.q} className="bg-navy-700/50 rounded-xl p-6 border border-navy-600/30">

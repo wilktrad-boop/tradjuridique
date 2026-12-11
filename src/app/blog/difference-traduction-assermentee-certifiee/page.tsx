@@ -24,7 +24,7 @@ export default function Article() {
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
             Traduction assermentée ou certifiée : quelle différence ?
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 15 mars 2026 · 6 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 6 min de lecture</p>
         </div>
       </section>
 
@@ -36,7 +36,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Qu&apos;est-ce qu&apos;une traduction assermentée ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            Une <strong>traduction assermentée</strong> est une traduction réalisée par un traducteur inscrit sur la liste officielle des experts judiciaires d&apos;une <strong>Cour d&apos;appel</strong>. Ce traducteur a prêté serment devant un tribunal, ce qui confère à ses traductions une <strong>valeur légale officielle</strong>.
+            Une <strong>traduction assermentée</strong>{" "}est une traduction réalisée par un traducteur inscrit sur la liste officielle des experts judiciaires d&apos;une <strong>Cour d&apos;appel</strong>. Ce traducteur a prêté serment devant un tribunal, ce qui confère à ses traductions une <strong>valeur légale officielle</strong>.
           </p>
           <p className="text-navy-600 leading-relaxed">
             La traduction assermentée porte le cachet officiel du traducteur, sa signature et son numéro d&apos;inscription auprès de la Cour d&apos;appel. Elle est indissociable du document original et est reconnue par toutes les administrations françaises et par de nombreuses institutions étrangères.
@@ -44,7 +44,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Qu&apos;est-ce qu&apos;une traduction certifiée ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            Une <strong>traduction certifiée conforme</strong> est une traduction accompagnée d&apos;une attestation signée par le traducteur professionnel, certifiant que la traduction est fidèle et complète par rapport au document original. Contrairement à la traduction assermentée, elle ne nécessite pas que le traducteur soit inscrit auprès d&apos;un tribunal.
+            Une <strong>traduction certifiée conforme</strong>{" "}est une traduction accompagnée d&apos;une attestation signée par le traducteur professionnel, certifiant que la traduction est fidèle et complète par rapport au document original. Contrairement à la traduction assermentée, elle ne nécessite pas que le traducteur soit inscrit auprès d&apos;un tribunal.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Tableau comparatif</h2>
@@ -63,7 +63,7 @@ export default function Article() {
                   ["Traducteur", "Inscrit à la Cour d'appel", "Professionnel qualifié"],
                   ["Cachet officiel", "Oui, avec n° d'inscription", "Attestation signée"],
                   ["Acceptée par les tribunaux", "Oui", "Non garanti"],
-                  ["Prix moyen", "À partir de 45€/page", "À partir de 30€/page"],
+                  ["Prix", "Sur devis", "Sur devis, souvent moins élevé"],
                   ["Délai", "2-5 jours", "1-3 jours"],
                 ].map(([critere, asser, cert]) => (
                   <tr key={critere} className="hover:bg-navy-50/50">
@@ -118,7 +118,8 @@ export default function Article() {
             <ul className="space-y-2">
               <li><Link href="/traduction-assermentee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Notre service de traduction assermentée →</Link></li>
               <li><Link href="/traduction-certifiee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Notre service de traduction certifiée conforme →</Link></li>
-              <li><Link href="/blog/prix-traduction-assermentee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Prix d&apos;une traduction assermentée : tarifs 2026 →</Link></li>
+              <li><Link href="/blog/prix-traduction-assermentee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Prix d&apos;une traduction assermentée : de quoi dépend le devis →</Link></li>
+              <li><Link href="/blog/traduction-contrat-commercial-international" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction de contrats commerciaux internationaux →</Link></li>
             </ul>
           </div>
 

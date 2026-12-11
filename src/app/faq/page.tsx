@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { HelpCircle, ArrowRight, MessageCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "FAQ Traduction Assermentée | Questions Fréquentes | ATJ",
+  title: "FAQ traduction assermentée : questions fréquentes",
   description:
-    "Toutes les réponses à vos questions sur la traduction assermentée, certifiée et juridique : tarifs, délais, documents acceptés, valeur légale. ATJ répond.",
+    "Toutes les réponses à vos questions sur la traduction assermentée, certifiée et juridique : devis, délais, documents acceptés, valeur légale. ATJ répond.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr/faq" },
 };
 
@@ -32,11 +32,11 @@ const categories = [
     ],
   },
   {
-    title: "Tarifs et devis",
+    title: "Prix et devis",
     questions: [
       {
         q: "Combien coûte une traduction assermentée ?",
-        a: "Nos tarifs commencent à 45 € par page (250 mots) pour une traduction standard. Le service express 48h est facturé 68 € par page, et le service urgent sous 24h est à 90 € par page. Le tarif final dépend du volume, de la langue et de la complexité du document. Demandez un devis gratuit pour un prix précis.",
+        a: "Le prix est établi sur devis, car il dépend de la langue, du volume, de la complexité du document et du délai. Envoyez un scan ou une photo lisible : vous recevez un devis gratuit, avec un prix ferme avant toute commande.",
       },
       {
         q: "Est-ce que le devis est vraiment gratuit et sans engagement ?",
@@ -44,11 +44,11 @@ const categories = [
       },
       {
         q: "Y a-t-il des frais supplémentaires (livraison, mise en forme...) ?",
-        a: "Le prix indiqué comprend la traduction et la certification. La livraison numérique (PDF signé) est incluse. Si vous avez besoin d'un envoi postal de l'original certifié, des frais de port peuvent s'appliquer selon votre localisation. Tout est précisé dans votre devis.",
+        a: "Le prix du devis comprend la traduction et la certification. La livraison numérique (PDF signé) est incluse. Si vous avez besoin d'un envoi postal de l'original certifié, des frais de port peuvent s'appliquer selon votre localisation. Tout est précisé dans votre devis.",
       },
       {
-        q: "Proposez-vous des tarifs dégressifs pour les volumes importants ?",
-        a: "Oui. Pour les cabinets d'avocats, notaires et entreprises ayant des besoins réguliers ou des volumes importants, nous proposons des conditions tarifaires adaptées. Contactez-nous directement pour obtenir une offre sur mesure.",
+        q: "Proposez-vous des conditions particulières pour les volumes importants ?",
+        a: "Oui. Pour les cabinets d'avocats, notaires et entreprises ayant des besoins réguliers ou des volumes importants, nous établissons un devis adapté au volume. Contactez-nous directement pour obtenir une offre sur mesure.",
       },
     ],
   },
@@ -103,7 +103,7 @@ const categories = [
       },
       {
         q: "Qu'est-ce qu'une apostille et en ai-je besoin ?",
-        a: "L'apostille est une certification officielle apposée sur un document public pour qu'il soit reconnu dans un autre pays signataire de la Convention de La Haye. Si vous devez faire reconnaître un document français à l'étranger ou vice versa, une apostille peut être nécessaire en complément de la traduction assermentée. Nous vous conseillons au cas par cas.",
+        a: "L'apostille est une certification officielle apposée sur un document public pour qu'il soit reconnu dans un autre pays partie à la Convention de La Haye. En France, elle est délivrée par les notaires depuis le 1er mai 2025. Si vous devez faire reconnaître un document français à l'étranger ou vice versa, une apostille peut être nécessaire en complément de la traduction assermentée. Nous vous conseillons au cas par cas.",
       },
     ],
   },
@@ -146,7 +146,7 @@ export default function FaqPage() {
               <span className="text-gold-400">questions</span> sur la traduction juridique
             </h1>
             <p className="text-lg text-navy-200 leading-relaxed mb-8">
-              Tarifs, délais, documents acceptés, valeur légale… Retrouvez ici les réponses aux
+              Devis, délais, documents acceptés, valeur légale… Retrouvez ici les réponses aux
               questions les plus fréquentes sur nos services de traduction assermentée et certifiée.
             </p>
             <Link

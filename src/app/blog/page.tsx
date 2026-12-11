@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { ArrowRight, Calendar } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Blog Traduction Juridique | Guides et Conseils",
+  title: "Blog traduction juridique : guides et conseils",
   description:
     "Guides pratiques, conseils et informations sur la traduction juridique, assermentée et certifiée. Tout savoir sur vos démarches de traduction officielle.",
   alternates: { canonical: "https://www.agence-traduction-juridique.fr/blog" },
@@ -36,11 +36,11 @@ const articles = [
   },
   {
     slug: "prix-traduction-assermentee",
-    title: "Prix d'une traduction assermentée : tarifs et facteurs",
+    title: "Prix d'une traduction assermentée : de quoi dépend le devis",
     excerpt:
-      "Découvrez les tarifs moyens d'une traduction assermentée en France, les facteurs qui influencent le prix et comment obtenir le meilleur rapport qualité-prix.",
+      "Les facteurs qui font varier le prix d'une traduction assermentée, ce qu'un devis doit contenir et comment comparer deux propositions.",
     date: "2026-03-12",
-    category: "Tarifs",
+    category: "Prix",
   },
   {
     slug: "traduction-assermentee-permis-de-conduire",
@@ -70,7 +70,7 @@ const articles = [
     slug: "traduction-assermentee-anglais",
     title: "Traduction assermentée anglais-français : tout savoir",
     excerpt:
-      "Tout sur la traduction assermentée entre l'anglais et le français : spécificités juridiques, délais, tarifs et points de vigilance.",
+      "Tout sur la traduction assermentée entre l'anglais et le français : spécificités juridiques, délais, devis et points de vigilance.",
     date: "2026-03-03",
     category: "Langues",
   },
@@ -84,9 +84,9 @@ const articles = [
   },
   {
     slug: "traduction-diplome-etranger",
-    title: "Faire traduire un diplôme étranger : procédure et coût",
+    title: "Faire traduire un diplôme étranger : procédure et délais",
     excerpt:
-      "Comment faire traduire un diplôme étranger en France : traduction assermentée, équivalences, procédure et coûts détaillés.",
+      "Comment faire traduire un diplôme étranger en France : traduction assermentée, équivalences, procédure et délais.",
     date: "2026-02-25",
     category: "Guide",
   },

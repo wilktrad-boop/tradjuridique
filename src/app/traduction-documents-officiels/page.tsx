@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { FileText, ArrowRight, CheckCircle, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction de Documents Officiels | Actes, Diplômes, Kbis, Permis",
+  title: "Traduction de documents officiels : actes, diplômes, Kbis",
   description:
     "Traduction assermentée de documents officiels : actes de naissance, permis de conduire, diplômes, Kbis, casier judiciaire, contrats. Traducteurs assermentés à Paris. Devis gratuit.",
   alternates: {
@@ -163,11 +163,11 @@ export default function DocumentsOfficielsPage() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { href: "/blog/traduction-acte-de-naissance", label: "État civil", title: "Traduction d'un acte de naissance", desc: "Procédure, version à fournir, délais et prix." },
+              { href: "/blog/traduction-acte-de-naissance", label: "État civil", title: "Traduction d'un acte de naissance", desc: "Procédure, version à fournir, délais et devis." },
               { href: "/blog/traduction-assermentee-acte-de-mariage", label: "État civil", title: "Traduction d'un acte de mariage", desc: "Cas d'usage, copie intégrale, apostille : tout ce qu'il faut savoir." },
               { href: "/blog/apostille-traduction-assermentee", label: "État civil", title: "Apostille et traduction assermentée", desc: "Quand faut-il une apostille ? Dans quel ordre obtenir les deux ?" },
               { href: "/blog/traduction-assermentee-permis-de-conduire", label: "Identité", title: "Traduction du permis de conduire", desc: "Échange de permis étranger en France : étapes et conseils." },
-              { href: "/blog/traduction-diplome-etranger", label: "Éducation", title: "Traduction d'un diplôme étranger", desc: "Équivalences, ENIC-NARIC, procédure et coût." },
+              { href: "/blog/traduction-diplome-etranger", label: "Éducation", title: "Traduction d'un diplôme étranger", desc: "Équivalences, ENIC-NARIC, procédure et délais." },
               { href: "/blog/traduction-assermentee-releve-de-notes", label: "Éducation", title: "Traduction d'un relevé de notes", desc: "Campus France, études à l'étranger, pièges à éviter." },
             ].map((guide) => (
               <Link
@@ -193,11 +193,12 @@ export default function DocumentsOfficielsPage() {
           <h2 className="text-2xl sm:text-3xl font-heading font-bold text-navy-900 mb-8 text-center">
             Services spécialisés par profil
           </h2>
-          <div className="grid sm:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { href: "/traduction-immigration", label: "Particuliers", title: "Démarches d'immigration", desc: "Visa, titre de séjour, OFPRA, naturalisation — traduction assermentée acceptée par toutes les préfectures." },
+              { href: "/traduction-particuliers", label: "Particuliers", title: "Documents personnels", desc: "État civil, diplômes, permis, jugements : vos documents traduits pour toutes vos démarches." },
+              { href: "/traduction-immigration", label: "Immigration", title: "Démarches d'immigration", desc: "Visa, titre de séjour, OFPRA, naturalisation — traduction assermentée acceptée par toutes les préfectures." },
               { href: "/traduction-juridique-cabinets", label: "Professionnels du droit", title: "Cabinets d'avocats & notaires", desc: "Confidentialité, délais prioritaires et interlocuteur dédié pour les professionnels du droit." },
-              { href: "/traduction-entreprise", label: "Entreprises", title: "Entreprises & organisations", desc: "Contrats internationaux, documents RH, conformité et propriété intellectuelle avec tarifs volume." },
+              { href: "/traduction-entreprise", label: "Entreprises", title: "Entreprises & organisations", desc: "Contrats internationaux, documents RH, conformité et propriété intellectuelle, sur devis." },
             ].map((item) => (
               <Link
                 key={item.href}

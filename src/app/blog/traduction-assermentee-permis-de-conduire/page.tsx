@@ -4,7 +4,7 @@ import { BlogCTA } from "@/components/BlogCTA";
 import { ArrowLeft, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction assermentée du permis de conduire : guide complet",
+  title: "Traduction assermentée du permis de conduire : guide",
   description:
     "Comment faire traduire votre permis de conduire par un traducteur assermenté ? Procédure, prix, délais et conseils pour l'échange de permis étranger en France.",
   alternates: {
@@ -24,7 +24,7 @@ export default function Article() {
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
             Traduction assermentée du permis de conduire : guide complet
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 10 mars 2026 · 5 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 5 min de lecture</p>
         </div>
       </section>
 
@@ -77,7 +77,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Prix et délais</h2>
           <p className="text-navy-600 leading-relaxed">
-            Le prix d&apos;une traduction assermentée de permis de conduire se situe généralement entre <strong>38 et 68€</strong>, selon la langue source. Le délai standard est de 1 à 2 jours ouvrables, avec possibilité de service express sous 24h.
+            Le prix d&apos;une traduction assermentée de permis de conduire est établi <strong>sur devis</strong>, selon la langue source et le format du permis (ancien modèle, carte, mentions au verso). Le délai standard est de 1 à 2 jours ouvrables, avec possibilité de service express sous 24h.
           </p>
 
           <div className="not-prose bg-navy-50 border border-navy-100 rounded-xl p-6 my-8">
@@ -86,6 +86,7 @@ export default function Article() {
               <li><Link href="/traduction-documents-officiels" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Tous nos services de traduction de documents officiels →</Link></li>
               <li><Link href="/blog/traduction-acte-de-naissance" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée d&apos;un acte de naissance →</Link></li>
               <li><Link href="/blog/apostille-traduction-assermentee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Apostille et traduction assermentée : quand en avez-vous besoin ? →</Link></li>
+              <li><Link href="/traduction-particuliers" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée pour les particuliers →</Link></li>
             </ul>
           </div>
 

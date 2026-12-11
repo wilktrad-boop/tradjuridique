@@ -59,7 +59,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Qu&apos;est-ce qu&apos;un traducteur assermenté ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            Un traducteur assermenté est un traducteur professionnel inscrit sur la <strong>liste des experts judiciaires</strong> établie par une Cour d&apos;appel. Il a prêté serment devant la Cour, s&apos;engageant à exercer sa mission avec honneur, probité et consciencieusement. Ses traductions portent un cachet officiel et ont une valeur légale.
+            Un traducteur assermenté est un traducteur professionnel inscrit sur la <strong>liste des experts judiciaires</strong>{" "}établie par une Cour d&apos;appel. Il a prêté serment devant la Cour, s&apos;engageant à exercer sa mission avec honneur, probité et consciencieusement. Ses traductions portent un cachet officiel et ont une valeur légale.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Conditions requises</h2>
@@ -88,7 +88,7 @@ export default function Article() {
 
           <h3 className="text-lg font-semibold text-navy-800">Étape 2 : Déposer le dossier</h3>
           <p className="text-navy-600 leading-relaxed">
-            Le dossier doit être déposé au <strong>Procureur de la République</strong> du Tribunal judiciaire de votre domicile, généralement avant le mois de mars pour l&apos;année suivante. Le Procureur transmet ensuite votre dossier à la Cour d&apos;appel avec son avis.
+            Le dossier doit être déposé au <strong>Procureur de la République</strong>{" "}du Tribunal judiciaire de votre domicile, généralement avant le mois de mars pour l&apos;année suivante. Le Procureur transmet ensuite votre dossier à la Cour d&apos;appel avec son avis.
           </p>
 
           <h3 className="text-lg font-semibold text-navy-800">Étape 3 : L&apos;instruction par la Cour d&apos;appel</h3>
@@ -108,7 +108,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Différence entre expert judiciaire et traducteur assermenté</h2>
           <p className="text-navy-600 leading-relaxed">
-            Dans la pratique, les termes sont souvent utilisés de manière interchangeable. Techniquement, le traducteur est inscrit sur la liste des <strong>experts judiciaires</strong> en qualité de traducteur-interprète. Le titre officiel est &laquo; expert judiciaire en traduction &raquo;, mais l&apos;appellation courante reste &laquo; traducteur assermenté &raquo;.
+            Dans la pratique, les termes sont souvent utilisés de manière interchangeable. Techniquement, le traducteur est inscrit sur la liste des <strong>experts judiciaires</strong>{" "}en qualité de traducteur-interprète. Le titre officiel est &laquo; expert judiciaire en traduction &raquo;, mais l&apos;appellation courante reste &laquo; traducteur assermenté &raquo;.
           </p>
 
           <div className="not-prose bg-navy-50 border border-navy-100 rounded-xl p-6 my-8">

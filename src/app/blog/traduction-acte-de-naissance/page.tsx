@@ -4,7 +4,7 @@ import { BlogCTA } from "@/components/BlogCTA";
 import { ArrowLeft, CheckCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction assermentée d'un acte de naissance : guide complet",
+  title: "Traduction assermentée d'un acte de naissance : guide",
   description:
     "Comment faire traduire un acte de naissance par un traducteur assermenté ? Démarches, prix, délais et cas d'usage (mariage, naturalisation, études).",
   alternates: {
@@ -37,14 +37,14 @@ export default function Article() {
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
             Traduction assermentée d&apos;un acte de naissance : démarches
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 5 mars 2026 · 5 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 5 min de lecture</p>
         </div>
       </section>
 
       <section className="py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 prose prose-navy max-w-none">
           <p className="text-lg text-navy-600 leading-relaxed">
-            L&apos;<strong>acte de naissance</strong> est l&apos;un des documents les plus fréquemment soumis à la traduction assermentée. Que ce soit pour un mariage, une demande de naturalisation, une inscription universitaire ou une procédure d&apos;immigration, la traduction officielle de ce document est souvent indispensable.
+            L&apos;<strong>acte de naissance</strong>{" "}est l&apos;un des documents les plus fréquemment soumis à la traduction assermentée. Que ce soit pour un mariage, une demande de naturalisation, une inscription universitaire ou une procédure d&apos;immigration, la traduction officielle de ce document est souvent indispensable.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Quand faut-il traduire un acte de naissance ?</h2>
@@ -67,7 +67,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Quelle version de l&apos;acte de naissance ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            Il existe plusieurs types d&apos;actes de naissance : la <strong>copie intégrale</strong>, l&apos;<strong>extrait avec filiation</strong> et l&apos;<strong>extrait sans filiation</strong>. La version demandée dépend de l&apos;organisme destinataire. Pour un mariage ou une naturalisation, la copie intégrale est généralement requise.
+            Il existe plusieurs types d&apos;actes de naissance : la <strong>copie intégrale</strong>, l&apos;<strong>extrait avec filiation</strong>{" "}et l&apos;<strong>extrait sans filiation</strong>. La version demandée dépend de l&apos;organisme destinataire. Pour un mariage ou une naturalisation, la copie intégrale est généralement requise.
           </p>
           <p className="text-navy-600 leading-relaxed">
             Assurez-vous de fournir un document récent (moins de 3 à 6 mois selon l&apos;organisme) pour éviter un rejet de votre dossier.
@@ -80,12 +80,12 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Prix et délais</h2>
           <p className="text-navy-600 leading-relaxed">
-            Le prix d&apos;une traduction assermentée d&apos;acte de naissance se situe entre <strong>55 et 85€</strong> selon la langue. Le délai standard est de 2 à 3 jours ouvrables. Un service express sous 24h est disponible moyennant un supplément.
+            Le prix d&apos;une traduction assermentée d&apos;acte de naissance est établi <strong>sur devis</strong>. Il dépend de la langue, de la version de l&apos;acte (extrait ou copie intégrale), des mentions marginales et du délai. Le délai standard est de 2 à 3 jours ouvrables, avec un service express sous 24h si votre dossier est urgent.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Faut-il une apostille ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            L&apos;apostille est un cachet officiel apposé par le tribunal compétent du pays d&apos;origine qui authentifie la signature et le sceau du document. Certains pays et certaines administrations l&apos;exigent en complément de la traduction assermentée. Pour les pays signataires de la Convention de La Haye, l&apos;apostille suffit. Pour les autres, une légalisation consulaire peut être nécessaire.
+            L&apos;apostille est un cachet officiel apposé par l&apos;autorité compétente du pays d&apos;origine (en France, les notaires) qui authentifie la signature et le sceau du document. Certains pays et certaines administrations l&apos;exigent en complément de la traduction assermentée. Pour les pays signataires de la Convention de La Haye, l&apos;apostille suffit. Pour les autres, une légalisation consulaire peut être nécessaire.
           </p>
 
           <div className="not-prose bg-navy-50 border border-navy-100 rounded-xl p-6 my-8">
@@ -95,6 +95,8 @@ export default function Article() {
               <li><Link href="/blog/apostille-traduction-assermentee" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Apostille et traduction assermentée : guide pratique →</Link></li>
               <li><Link href="/traduction-immigration" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction pour démarches d&apos;immigration (visa, titre de séjour, naturalisation) →</Link></li>
               <li><Link href="/traduction-documents-officiels" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Tous nos services de traduction de documents officiels →</Link></li>
+              <li><Link href="/traduction-particuliers" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée pour les particuliers →</Link></li>
+              <li><Link href="/blog/traduction-assermentee-anglais" className="text-gold-600 hover:text-gold-700 font-medium text-sm hover:underline">Traduction assermentée anglais-français →</Link></li>
             </ul>
           </div>
 

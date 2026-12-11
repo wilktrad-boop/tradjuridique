@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traducteur Assermenté Paris | Traduction Officielle 75 | ATJ",
+  title: "Traducteur assermenté à Paris : traduction officielle",
   description:
     "Traducteur assermenté à Paris inscrit près la Cour d'appel de Paris. Traduction officielle pour préfecture, tribunal, OFPRA. Devis gratuit, délai 48h.",
   alternates: {

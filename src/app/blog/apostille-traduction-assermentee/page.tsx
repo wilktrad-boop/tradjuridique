@@ -6,7 +6,7 @@ import { ArrowLeft, CheckCircle, AlertCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Apostille et traduction assermentée : guide pratique",
   description:
-    "Comprendre l'apostille et son lien avec la traduction assermentée : définition, ordre des démarches, pays signataires de la Convention de La Haye, coûts et délais.",
+    "Apostille en France : délivrée par les notaires depuis mai 2025, coût, délai, pays concernés et ordre des démarches avec la traduction assermentée.",
   alternates: {
     canonical: "https://www.agence-traduction-juridique.fr/blog/apostille-traduction-assermentee",
   },
@@ -19,33 +19,32 @@ const faqItems = [
   },
   {
     q: "Combien coûte une apostille en France ?",
-    a: "La délivrance de l'apostille par la Cour d'appel est gratuite en France. Seuls d'éventuels frais d'envoi postal ou de déplacement au greffe peuvent s'ajouter.",
+    a: "Pour un particulier, la redevance officielle est de 10 € HT par acte en délai normal et de 20 € HT en délai rapide, jusqu'à 3 actes. À partir du 4e acte, elle passe à 5 € HT et 10 € HT. Des frais de réexpédition, plafonnés à 5 € HT, peuvent s'ajouter.",
   },
   {
     q: "Quel est le délai pour obtenir une apostille en France ?",
-    a: "Le délai varie selon la Cour d'appel : comptez généralement de quelques jours à deux semaines. Certains greffes proposent un traitement accéléré sur demande motivée.",
+    a: "Le délai normal est de 3 jours ouvrés et le délai rapide de 24 heures. Le délai normal court à partir du moment où la signature du document figure dans la base nationale des signatures publiques : prévoyez une marge si ce n'est pas encore le cas.",
   },
   {
     q: "Mon pays n'est pas signataire de la Convention de La Haye. Que faire ?",
-    a: "Il faut passer par la légalisation consulaire : le document doit d'abord être certifié par le ministère de l'Europe et des Affaires étrangères français (service des légalisations), puis par le consulat ou l'ambassade du pays de destination en France.",
+    a: "Il faut en général faire légaliser le document : d'abord par le notariat, compétent depuis le 1er septembre 2025, puis par l'ambassade ou le consulat du pays de destination en France. Certains pays dispensent de toute formalité : vérifiez la règle applicable dans le récapitulatif par pays du ministère des Affaires étrangères.",
   },
   {
     q: "Peut-on apostiller une traduction assermentée ?",
-    a: "Oui, dans certains cas. Si le pays de destination exige que la traduction elle-même soit apostillée (pour authentifier la signature du traducteur), il faut faire apposer une apostille sur la traduction assermentée après sa réalisation.",
+    a: "Oui, à trois conditions : la traduction est faite par un traducteur assermenté, sa signature a été certifiée (certification matérielle de signature) et la traduction est présentée avec le document d'origine.",
   },
 ];
 
 const signataires = [
-  "Allemagne", "Argentine", "Australie", "Autriche", "Belgique", "Brésil",
-  "Chili", "Colombie", "Espagne", "États-Unis", "Grèce", "Inde",
-  "Italie", "Japon", "Maroc (depuis 2023)", "Mexique", "Pays-Bas",
+  "Algérie (depuis juillet 2026)", "Allemagne", "Arabie saoudite", "Argentine", "Australie",
+  "Autriche", "Belgique", "Brésil", "Canada", "Chili", "Chine", "Colombie", "Espagne", "États-Unis", "Grèce", "Inde",
+  "Italie", "Japon", "Maroc", "Mexique", "Pays-Bas",
   "Pologne", "Portugal", "Roumanie", "Royaume-Uni", "Russie",
-  "Suisse", "Turquie", "Ukraine",
+  "Sénégal", "Suisse", "Tunisie", "Turquie", "Ukraine",
 ];
 
 const nonSignataires = [
-  "Algérie", "Tunisie", "Sénégal", "Côte d'Ivoire",
-  "Cameroun", "Mali", "Chine (continentale)", "Arabie saoudite",
+  "Côte d'Ivoire", "Cameroun", "Mali", "Madagascar", "Égypte", "Liban",
 ];
 
 export default function Article() {
@@ -75,7 +74,7 @@ export default function Article() {
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
             Apostille et traduction assermentée : guide pratique
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 28 février 2026 · 8 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 8 min de lecture</p>
         </div>
       </section>
 
@@ -96,7 +95,7 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Qu&apos;est-ce qu&apos;une apostille ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            L&apos;apostille est un certificat d&apos;authenticité délivré par une autorité compétente (en France, la Cour d&apos;appel) qui atteste de la véracité de la signature, de la qualité du signataire et de l&apos;identité du sceau apposé sur un document public. Elle a été instaurée par la <strong>Convention de La Haye du 5 octobre 1961</strong>, aujourd&apos;hui ratifiée par plus de 125 pays.
+            L&apos;apostille est un certificat d&apos;authenticité délivré par une autorité compétente (en France, le notariat depuis le 1er mai 2025) qui atteste de la véracité de la signature, de la qualité du signataire et de l&apos;identité du sceau apposé sur un document public. Elle a été instaurée par la <strong>Convention de La Haye du 5 octobre 1961</strong>, qui compte 130 parties en 2026.
           </p>
           <p className="text-navy-600 leading-relaxed">
             Attention : l&apos;apostille <strong>n&apos;est pas une traduction</strong>. Elle authentifie uniquement la forme du document original. Si le pays destinataire ne comprend pas la langue du document, une traduction assermentée reste indispensable en complément.
@@ -107,7 +106,7 @@ export default function Article() {
           <div className="not-prose space-y-4 my-6">
             <div className="bg-navy-50 rounded-xl p-5 border border-navy-100">
               <p className="font-semibold text-navy-900 mb-1">Document français → pays étranger</p>
-              <p className="text-navy-600 text-sm">Faites d&apos;abord <strong>apostiller le document original</strong> par la Cour d&apos;appel compétente, puis faites-le <strong>traduire par un traducteur assermenté du pays de destination</strong>.</p>
+              <p className="text-navy-600 text-sm">Faites d&apos;abord <strong>apostiller le document original</strong> par le notariat, puis faites-le <strong>traduire par un traducteur assermenté du pays de destination</strong>.</p>
             </div>
             <div className="bg-gold-50 rounded-xl p-5 border border-gold-100">
               <p className="font-semibold text-navy-900 mb-1">Document étranger → France</p>
@@ -134,11 +133,15 @@ export default function Article() {
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Pays signataires et non-signataires</h2>
           <p className="text-navy-600 leading-relaxed">
-            La Convention de La Haye compte plus de 125 pays signataires. Voici les principaux pays concernant les ressortissants français et les démarches en France :
+            La Convention de La Haye compte 130 parties. Plusieurs pays l&apos;ont rejointe récemment, dont la Chine et le Sénégal en 2023, puis l&apos;Algérie en 2026. La liste officielle est tenue à jour par la{" "}
+            <a href="https://www.hcch.net/fr/instruments/conventions/status-table/?cid=41" target="_blank" rel="noopener" className="text-gold-600 hover:underline">Conférence de La Haye</a>.
+          </p>
+          <p className="text-navy-600 leading-relaxed">
+            Dans l&apos;Union européenne, les documents d&apos;état civil (naissance, mariage, décès…) circulent entre États membres <strong>sans apostille</strong>. Vous pouvez aussi demander à la mairie un <strong>formulaire multilingue</strong>, qui évite souvent la traduction. L&apos;administration destinataire peut toutefois en demander une si nécessaire.
           </p>
           <div className="not-prose grid sm:grid-cols-2 gap-4 my-6">
             <div className="bg-green-50 border border-green-100 rounded-xl p-5">
-              <p className="font-semibold text-green-800 mb-3 text-sm uppercase tracking-wide">Signataires — apostille suffisante</p>
+              <p className="font-semibold text-green-800 mb-3 text-sm uppercase tracking-wide">Parties à la convention — apostille</p>
               <div className="flex flex-wrap gap-2">
                 {signataires.map((pays) => (
                   <span key={pays} className="px-2.5 py-1 bg-white border border-green-200 rounded-full text-green-800 text-xs font-medium">{pays}</span>
@@ -146,25 +149,26 @@ export default function Article() {
               </div>
             </div>
             <div className="bg-red-50 border border-red-100 rounded-xl p-5">
-              <p className="font-semibold text-red-800 mb-3 text-sm uppercase tracking-wide">Non-signataires — légalisation requise</p>
+              <p className="font-semibold text-red-800 mb-3 text-sm uppercase tracking-wide">Hors convention — légalisation en général</p>
               <div className="flex flex-wrap gap-2">
                 {nonSignataires.map((pays) => (
                   <span key={pays} className="px-2.5 py-1 bg-white border border-red-200 rounded-full text-red-800 text-xs font-medium">{pays}</span>
                 ))}
               </div>
-              <p className="text-red-700 text-xs mt-3 italic">Liste non exhaustive — vérifiez toujours auprès de l&apos;ambassade concernée.</p>
+              <p className="text-red-700 text-xs mt-3 italic">Liste non exhaustive. Des accords bilatéraux peuvent dispenser de formalité : vérifiez auprès de l&apos;ambassade concernée.</p>
             </div>
           </div>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Comment obtenir une apostille en France ?</h2>
           <p className="text-navy-600 leading-relaxed">
-            En France, l&apos;apostille est délivrée par le <strong>service de l&apos;apostille de la Cour d&apos;appel</strong> dont dépend l&apos;autorité qui a émis le document.
+            Depuis le <strong>1er mai 2025</strong>, l&apos;apostille est délivrée par les <strong>notaires</strong>, dans 15 centres régionaux. Les Cours d&apos;appel ne s&apos;en chargent plus. La{" "}
+            <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1400" target="_blank" rel="noopener" className="text-gold-600 hover:underline">fiche officielle de Service-Public</a> détaille la démarche.
           </p>
           <div className="not-prose grid sm:grid-cols-3 gap-4 my-6 text-center">
             {[
-              { label: "Coût", value: "Gratuit", note: "Frais d'envoi postal en sus" },
-              { label: "Délai", value: "3 à 15 jours", note: "Selon la Cour d'appel" },
-              { label: "Validité", value: "Illimitée", note: "Sauf si le document original expire" },
+              { label: "Redevance officielle", value: "10 € HT", note: "Par acte, en délai normal, jusqu'à 3 actes" },
+              { label: "Délai normal", value: "3 jours ouvrés", note: "24 h en délai rapide (20 € HT)" },
+              { label: "Qui la délivre", value: "Les notaires", note: "Depuis le 1er mai 2025" },
             ].map((item) => (
               <div key={item.label} className="bg-navy-50 rounded-xl p-4 border border-navy-100">
                 <p className="text-xs font-semibold text-navy-400 uppercase tracking-wide mb-1">{item.label}</p>
@@ -174,17 +178,17 @@ export default function Article() {
             ))}
           </div>
           <p className="text-navy-600 leading-relaxed">
-            Déposez le document original (ou une copie certifiée conforme) au greffe de la Cour d&apos;appel compétente, accompagné d&apos;un formulaire de demande. Certains greffes acceptent les demandes par courrier ou en ligne.
+            La demande se fait en ligne sur la plateforme du notariat ou au guichet de l&apos;un des centres. Les actes établis par un agent diplomatique ou consulaire ne peuvent pas être apostillés.
           </p>
 
-          <h2 className="text-2xl font-heading font-bold text-navy-900">Pays non signataires : la légalisation consulaire</h2>
+          <h2 className="text-2xl font-heading font-bold text-navy-900">Pays hors convention : la légalisation</h2>
           <p className="text-navy-600 leading-relaxed">
-            Pour les pays qui n&apos;ont pas signé la Convention de La Haye, une procédure de <strong>légalisation consulaire</strong> remplace l&apos;apostille. Elle est plus longue et plus coûteuse.
+            Pour les pays qui n&apos;ont pas rejoint la Convention de La Haye, une <strong>légalisation</strong>{" "}remplace en général l&apos;apostille. Elle demande une étape de plus, auprès du consulat.
           </p>
           <ol className="space-y-3 list-none pl-0">
             {[
-              { n: "1", text: "Certification par le ministère de l'Europe et des Affaires étrangères (service des légalisations, à Paris)." },
-              { n: "2", text: "Légalisation par le consulat ou l'ambassade du pays de destination en France." },
+              { n: "1", text: "Légalisation par le notariat, compétent depuis le 1er septembre 2025 à la place du ministère des Affaires étrangères." },
+              { n: "2", text: "Seconde légalisation par l'ambassade ou le consulat du pays de destination en France." },
               { n: "3", text: "Traduction assermentée du document légalisé, si nécessaire." },
             ].map((step) => (
               <li key={step.n} className="flex items-start gap-3 text-navy-600">
@@ -195,7 +199,7 @@ export default function Article() {
           </ol>
           <div className="not-prose bg-amber-50 border border-amber-200 rounded-xl p-5 my-6 flex gap-3">
             <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-            <p className="text-amber-800 text-sm leading-relaxed">Comptez <strong>2 à 6 semaines</strong> pour une légalisation consulaire complète. Renseignez-vous auprès du consulat concerné avant d&apos;engager les démarches.</p>
+            <p className="text-amber-800 text-sm leading-relaxed">Le délai et le coût de l&apos;étape consulaire varient d&apos;un pays à l&apos;autre. Renseignez-vous auprès du consulat concerné avant d&apos;engager les démarches.</p>
           </div>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Questions fréquentes</h2>

@@ -22,7 +22,7 @@ const navigation = [
   { name: "Accueil", href: "/" },
   { name: "Services", href: "#", children: services },
   { name: "Langues", href: "/langues" },
-  { name: "Tarifs", href: "/tarifs" },
+  { name: "Prix sur devis", href: "/tarifs" },
   { name: "FAQ", href: "/faq" },
   { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },

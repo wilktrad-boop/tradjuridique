@@ -31,7 +31,7 @@ export default function Article() {
       <section className="py-16 lg:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 prose prose-navy max-w-none">
           <p className="text-lg text-navy-600 leading-relaxed">
-            Dans le commerce international, la <strong>traduction de contrats</strong> est un enjeu majeur. Une erreur de traduction dans une clause contractuelle peut avoir des conséquences financières et juridiques considérables. C&apos;est pourquoi il est essentiel de confier cette tâche à des traducteurs spécialisés en droit.
+            Dans le commerce international, la <strong>traduction de contrats</strong>{" "}est un enjeu majeur. Une erreur de traduction dans une clause contractuelle peut avoir des conséquences financières et juridiques considérables. C&apos;est pourquoi il est essentiel de confier cette tâche à des traducteurs spécialisés en droit.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Pourquoi la traduction juridique des contrats est critique</h2>

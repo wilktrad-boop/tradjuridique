@@ -6,7 +6,7 @@ import { ArrowLeft, CheckCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Traduction assermentée anglais-français : tout savoir",
   description:
-    "Traduction assermentée anglais-français et français-anglais : spécificités juridiques, documents concernés, tarifs et délais. Guide complet.",
+    "Traduction assermentée anglais-français et français-anglais : spécificités juridiques, documents concernés, devis et délais. Guide complet.",
   alternates: {
     canonical: "https://www.agence-traduction-juridique.fr/blog/traduction-assermentee-anglais",
   },
@@ -24,7 +24,7 @@ export default function Article() {
           <h1 className="text-3xl sm:text-4xl font-heading font-bold text-white mt-4 leading-tight">
             Traduction assermentée anglais-français : tout savoir
           </h1>
-          <p className="text-navy-300 text-sm mt-4">Mis à jour le 3 mars 2026 · 5 min de lecture</p>
+          <p className="text-navy-300 text-sm mt-4">Mis à jour le 11 décembre 2026 · 5 min de lecture</p>
         </div>
       </section>
 
@@ -61,9 +61,9 @@ export default function Article() {
             ))}
           </ul>
 
-          <h2 className="text-2xl font-heading font-bold text-navy-900">Tarifs et délais</h2>
+          <h2 className="text-2xl font-heading font-bold text-navy-900">Prix et délais</h2>
           <p className="text-navy-600 leading-relaxed">
-            L&apos;anglais étant une langue courante, les tarifs de traduction assermentée anglais-français sont parmi les plus compétitifs. Comptez entre <strong>38 et 75€ par page</strong> selon le type de document, avec un délai de 1 à 3 jours ouvrables en standard.
+            L&apos;anglais étant une langue courante, les traducteurs assermentés sont nombreux et les délais plus courts que pour une langue rare : comptez 1 à 3 jours ouvrables en standard. Le prix est établi <strong>sur devis</strong>, selon le type de document, sa longueur et le délai souhaité.
           </p>
 
           <h2 className="text-2xl font-heading font-bold text-navy-900">Anglais britannique vs anglais américain</h2>

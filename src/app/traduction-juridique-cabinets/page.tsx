@@ -14,9 +14,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Traduction Juridique pour Cabinets d'Avocats et Notaires | ATJ",
+  title: "Traduction juridique pour avocats et notaires",
   description:
-    "Service de traduction juridique dédié aux cabinets d'avocats, notaires et entreprises. Traducteurs assermentés, confidentialité absolue, tarifs volume. Devis gratuit.",
+    "Service de traduction juridique dédié aux cabinets d'avocats, notaires et entreprises. Traducteurs assermentés, confidentialité absolue, interlocuteur dédié. Devis gratuit.",
   alternates: {
     canonical:
       "https://www.agence-traduction-juridique.fr/traduction-juridique-cabinets",
@@ -50,9 +50,9 @@ const features = [
   },
   {
     icon: Users,
-    title: "Tarifs volume",
+    title: "Devis adapté aux volumes",
     description:
-      "Conditions tarifaires préférentielles pour les partenaires réguliers. Facturation mensuelle consolidée disponible pour les cabinets avec besoins récurrents.",
+      "Conditions préférentielles pour les partenaires réguliers, établies sur devis. Facturation mensuelle consolidée disponible pour les cabinets avec besoins récurrents.",
   },
   {
     icon: Briefcase,
@@ -124,7 +124,7 @@ export default function TraductionCabinetsPage() {
               name: "ATJ - Agence de Traduction Juridique",
             },
             description:
-              "Service de traduction assermentée dédié aux cabinets d'avocats, notaires et entreprises avec confidentialité absolue, délais prioritaires et tarifs volume.",
+              "Service de traduction assermentée dédié aux cabinets d'avocats, notaires et entreprises avec confidentialité absolue, délais prioritaires et devis sur mesure.",
             areaServed: "FR",
             serviceType: "Traduction juridique professionnelle",
           }),
@@ -255,25 +255,21 @@ export default function TraductionCabinetsPage() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
-              Tarification adaptée aux professionnels
+              Un devis adapté aux professionnels
             </h2>
             <p className="text-navy-600 text-lg">
-              Des conditions tarifaires pensées pour les besoins réguliers des cabinets et études.
+              Choisissez votre délai : le prix est établi sur devis gratuit, selon les langues et le volume.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
                 label: "Standard",
-                price: "45 €",
-                unit: "par page",
                 delay: "2–5 jours",
                 items: ["Traduction assermentée", "Cachet officiel", "Livraison numérique"],
               },
               {
                 label: "Express",
-                price: "68 €",
-                unit: "par page",
                 delay: "48h",
                 featured: true,
                 items: [
@@ -284,8 +280,6 @@ export default function TraductionCabinetsPage() {
               },
               {
                 label: "Urgent",
-                price: "90 €",
-                unit: "par page",
                 delay: "24h",
                 items: ["Traduction assermentée", "Cachet officiel", "Livraison numérique urgente"],
               },
@@ -307,22 +301,17 @@ export default function TraductionCabinetsPage() {
                 </p>
                 <div className="flex items-end gap-1 mb-1">
                   <span
-                    className={`text-4xl font-heading font-bold ${
+                    className={`text-3xl font-heading font-bold ${
                       plan.featured ? "text-white" : "text-navy-900"
                     }`}
                   >
-                    {plan.price}
-                  </span>
-                  <span
-                    className={`text-sm mb-1 ${plan.featured ? "text-navy-300" : "text-navy-500"}`}
-                  >
-                    {plan.unit}
+                    Sur devis
                   </span>
                 </div>
                 <p
                   className={`text-xs italic mb-2 ${plan.featured ? "text-navy-400" : "text-navy-400"}`}
                 >
-                  Selon la paire de langues et la complexité du document
+                  Prix selon la paire de langues et la complexité du document
                 </p>
                 <p
                   className={`text-sm mb-6 ${plan.featured ? "text-navy-300" : "text-navy-500"}`}
@@ -359,7 +348,7 @@ export default function TraductionCabinetsPage() {
             ))}
           </div>
           <p className="text-center text-navy-500 text-sm mt-8">
-            Tarifs dégressifs pour les partenaires avec besoins récurrents.{" "}
+            Conditions préférentielles pour les partenaires avec besoins récurrents.{" "}
             <Link href="/contact" className="text-gold-600 hover:text-gold-700 font-semibold">
               Contactez-nous pour un devis volume.
             </Link>
