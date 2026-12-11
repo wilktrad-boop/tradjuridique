@@ -5,161 +5,144 @@ import { useState } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
 
 const services = [
-  { name: "Traduction Assermentée", href: "/traduction-assermentee" },
-  { name: "Traduction Certifiée", href: "/traduction-certifiee" },
-  { name: "Documents Officiels", href: "/traduction-documents-officiels" },
-  { name: "Traduction Immigration", href: "/traduction-immigration" },
-  { name: "Cabinets & Notaires", href: "/traduction-juridique-cabinets" },
-  { name: "Traduction Entreprise", href: "/traduction-entreprise" },
-  { name: "Traduction Particuliers", href: "/traduction-particuliers" },
+  { name: "Traduction assermentée", href: "/traduction-assermentee" },
+  { name: "Traduction certifiée", href: "/traduction-certifiee" },
+  { name: "Documents officiels", href: "/traduction-documents-officiels" },
   { name: "Apostille", href: "/apostille" },
-  { name: "Paris & IDF", href: "/traducteur-assermente-paris" },
-  { name: "Lyon & AuRA", href: "/traducteur-assermente-lyon" },
-  { name: "Montpellier & Occitanie", href: "/traducteur-assermente-montpellier" },
+  { name: "Particuliers", href: "/traduction-particuliers" },
+  { name: "Immigration", href: "/traduction-immigration" },
+  { name: "Avocats et notaires", href: "/traduction-juridique-cabinets" },
+  { name: "Entreprises", href: "/traduction-entreprise" },
+  { name: "Paris et Île-de-France", href: "/traducteur-assermente-paris" },
+  { name: "Lyon et Auvergne-Rhône-Alpes", href: "/traducteur-assermente-lyon" },
+  { name: "Montpellier et Occitanie", href: "/traducteur-assermente-montpellier" },
 ];
 
 const navigation = [
-  { name: "Accueil", href: "/" },
-  { name: "Services", href: "#", children: services },
   { name: "Langues", href: "/langues" },
   { name: "Prix sur devis", href: "/tarifs" },
+  { name: "Guides", href: "/blog" },
   { name: "FAQ", href: "/faq" },
-  { name: "Blog", href: "/blog" },
   { name: "Contact", href: "/contact" },
 ];
+
+const navItem =
+  "rounded-md px-3 py-2 text-[15px] leading-6 text-ink-2 transition-colors hover:bg-ink/5 hover:text-ink";
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
 
+  const closeAll = () => {
+    setMobileOpen(false);
+    setServicesOpen(false);
+  };
+
   return (
-    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-navy-100 shadow-sm">
-      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-20 items-center justify-between">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
-            <div className="flex items-center justify-center w-12 h-12 bg-navy-800 rounded-lg group-hover:bg-navy-700 transition-colors">
-              <span className="text-gold-400 font-heading font-bold text-xl">ATJ</span>
-            </div>
-            <div className="hidden sm:block">
-              <p className="text-navy-800 font-heading font-bold text-lg leading-tight">
-                Agence de Traduction
-              </p>
-              <p className="text-gold-600 text-xs font-semibold tracking-wider uppercase">
-                Juridique
-              </p>
-            </div>
+    <header
+      className="sticky top-0 z-50 border-b border-line bg-paper"
+      onKeyDown={(e) => {
+        if (e.key === "Escape") closeAll();
+      }}
+    >
+      <nav aria-label="Navigation principale" className="wrap">
+        <div className="flex h-[72px] items-center gap-4 xl:gap-8">
+          <Link href="/" onClick={closeAll} className="flex items-center gap-3">
+            <span className="flex h-9 w-11 items-center justify-center rounded bg-ink font-heading text-[15px] font-medium text-white">
+              ATJ
+            </span>
+            <span className="font-heading text-base leading-5 font-medium whitespace-nowrap sm:text-[17px] lg:hidden xl:inline">
+              Agence de traduction juridique
+            </span>
           </Link>
 
-          {/* Desktop Nav */}
-          <div className="hidden lg:flex items-center gap-1">
-            {navigation.map((item) =>
-              item.children ? (
-                <div
-                  key={item.name}
-                  className="relative"
-                  onMouseEnter={() => setServicesOpen(true)}
-                  onMouseLeave={() => setServicesOpen(false)}
-                >
-                  <button className="flex items-center gap-1 px-4 py-2 text-sm font-medium text-navy-700 hover:text-navy-900 rounded-lg hover:bg-navy-50 transition-colors">
-                    {item.name}
-                    <ChevronDown className="w-4 h-4" />
-                  </button>
-                  {servicesOpen && (
-                    <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-xl shadow-xl border border-navy-100 py-2 animate-in fade-in slide-in-from-top-2">
-                      {item.children.map((child) => (
-                        <Link
-                          key={child.href}
-                          href={child.href}
-                          className="block px-4 py-3 text-sm text-navy-700 hover:bg-navy-50 hover:text-navy-900 transition-colors"
-                        >
-                          {child.name}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              ) : (
-                <Link
-                  key={item.name}
-                  href={item.href}
-                  className="px-4 py-2 text-sm font-medium text-navy-700 hover:text-navy-900 rounded-lg hover:bg-navy-50 transition-colors"
-                >
-                  {item.name}
-                </Link>
-              )
-            )}
-          </div>
-
-          {/* CTA */}
-          <div className="hidden lg:flex items-center gap-3">
-            <Link
-              href="/devis"
-              className="inline-flex items-center px-6 py-2.5 bg-gold-500 hover:bg-gold-600 text-white font-semibold text-sm rounded-lg transition-colors shadow-md shadow-gold-500/20"
+          {/* Ordinateur */}
+          <div className="hidden items-center lg:flex">
+            <div
+              className="relative"
+              onMouseEnter={() => setServicesOpen(true)}
+              onMouseLeave={() => setServicesOpen(false)}
+              onBlur={(e) => {
+                if (!e.currentTarget.contains(e.relatedTarget)) setServicesOpen(false);
+              }}
             >
-              Devis gratuit
-            </Link>
+              <button
+                type="button"
+                aria-expanded={servicesOpen}
+                onClick={() => setServicesOpen(true)}
+                className={`flex items-center gap-1 ${navItem}`}
+              >
+                Services
+                <ChevronDown className="h-4 w-4" strokeWidth={1.5} />
+              </button>
+              {servicesOpen && (
+                <div className="absolute top-full left-0 w-[520px] pt-2">
+                  <div className="grid grid-cols-2 gap-x-2 rounded-[10px] border border-line bg-sheet p-3 shadow-[0_8px_24px_rgb(20_33_61/0.08)]">
+                    {services.map((item) => (
+                      <Link key={item.href} href={item.href} onClick={closeAll} className={navItem}>
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+            {navigation.map((item) => (
+              <Link key={item.href} href={item.href} className={navItem}>
+                {item.name}
+              </Link>
+            ))}
           </div>
 
-          {/* Mobile toggle */}
-          <button
-            onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 rounded-lg text-navy-700 hover:bg-navy-50"
+          <Link
+            href="/devis"
+            className="btn ml-auto hidden min-h-10! px-4! py-2! text-[15px]! lg:inline-flex"
           >
-            {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            Demander un devis
+          </Link>
+
+          <button
+            type="button"
+            aria-expanded={mobileOpen}
+            aria-label={mobileOpen ? "Fermer le menu" : "Ouvrir le menu"}
+            onClick={() => setMobileOpen(!mobileOpen)}
+            className="-mr-2 ml-auto flex h-11 w-11 items-center justify-center rounded-md text-ink lg:hidden"
+          >
+            {mobileOpen ? (
+              <X className="h-6 w-6" strokeWidth={1.5} />
+            ) : (
+              <Menu className="h-6 w-6" strokeWidth={1.5} />
+            )}
           </button>
         </div>
 
-        {/* Mobile Nav */}
+        {/* Mobile */}
         {mobileOpen && (
-          <div className="lg:hidden pb-6 border-t border-navy-100 mt-2 pt-4">
-            <div className="flex flex-col gap-1">
-              {navigation.map((item) =>
-                item.children ? (
-                  <div key={item.name}>
-                    <button
-                      onClick={() => setServicesOpen(!servicesOpen)}
-                      className="flex items-center justify-between w-full px-4 py-3 text-sm font-medium text-navy-700 rounded-lg hover:bg-navy-50"
-                    >
-                      {item.name}
-                      <ChevronDown
-                        className={`w-4 h-4 transition-transform ${servicesOpen ? "rotate-180" : ""}`}
-                      />
-                    </button>
-                    {servicesOpen && (
-                      <div className="ml-4 flex flex-col gap-1">
-                        {item.children.map((child) => (
-                          <Link
-                            key={child.href}
-                            href={child.href}
-                            onClick={() => setMobileOpen(false)}
-                            className="px-4 py-2 text-sm text-navy-600 hover:text-navy-900 rounded-lg hover:bg-navy-50"
-                          >
-                            {child.name}
-                          </Link>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                ) : (
-                  <Link
-                    key={item.name}
-                    href={item.href}
-                    onClick={() => setMobileOpen(false)}
-                    className="px-4 py-3 text-sm font-medium text-navy-700 rounded-lg hover:bg-navy-50"
-                  >
-                    {item.name}
-                  </Link>
-                )
-              )}
+          <div className="max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-line pt-4 pb-6 lg:hidden">
+            <Link href="/devis" onClick={closeAll} className="btn mb-4 w-full">
+              Demander un devis
+            </Link>
+            {navigation.map((item) => (
               <Link
-                href="/devis"
-                onClick={() => setMobileOpen(false)}
-                className="mt-4 mx-4 text-center px-6 py-3 bg-gold-500 hover:bg-gold-600 text-white font-semibold text-sm rounded-lg transition-colors"
+                key={item.href}
+                href={item.href}
+                onClick={closeAll}
+                className="block border-b border-line py-3 text-[17px] leading-6"
               >
-                Devis gratuit
+                {item.name}
               </Link>
-            </div>
+            ))}
+            <p className="note mt-6 mb-1">Services</p>
+            {services.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={closeAll}
+                className="block py-2.5 text-base leading-6 text-ink-2"
+              >
+                {item.name}
+              </Link>
+            ))}
           </div>
         )}
       </nav>

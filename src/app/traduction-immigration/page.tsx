@@ -1,16 +1,6 @@
 import Link from "next/link";
-import Image from "next/image";
 import type { Metadata } from "next";
-import {
-  Shield,
-  CheckCircle,
-  ArrowRight,
-  FileCheck,
-  Clock,
-  Globe,
-  AlertCircle,
-  Users,
-} from "lucide-react";
+import { PageHero } from "@/components/PageHero";
 
 export const metadata: Metadata = {
   title: "Traduction pour l'immigration : visa, séjour, OFPRA",
@@ -23,37 +13,31 @@ export const metadata: Metadata = {
 
 const features = [
   {
-    icon: Shield,
     title: "Traductions reconnues",
     description:
       "Nos traductions assermentées sont acceptées par toutes les préfectures françaises, l'OFPRA, les consulats et les ambassades.",
   },
   {
-    icon: FileCheck,
     title: "Traducteurs assermentés",
     description:
       "Chaque traduction est réalisée par un traducteur inscrit auprès de la Cour d'appel, ce qui lui confère une valeur légale officielle.",
   },
   {
-    icon: Clock,
     title: "Délais adaptés à l'urgence",
     description:
       "Nous savons que les délais administratifs peuvent être serrés. Service express 48h et urgent 24h disponibles.",
   },
   {
-    icon: Globe,
     title: "Toutes les langues",
     description:
-      "Plus de 30 langues couvertes : arabe, anglais, russe, espagnol, turc, chinois, dari, pashto, et bien d'autres.",
+      "Plus de 30 langues couvertes : arabe, anglais, russe, espagnol, turc, chinois, dari, pashto, et bien d'autres.",
   },
   {
-    icon: Users,
     title: "Expertise immigration",
     description:
-      "Nos traducteurs connaissent parfaitement les exigences spécifiques de chaque démarche : OFPRA, préfecture, naturalisation.",
+      "Nos traducteurs connaissent parfaitement les exigences spécifiques de chaque démarche : OFPRA, préfecture, naturalisation.",
   },
   {
-    icon: Shield,
     title: "Confidentialité garantie",
     description:
       "Vos documents personnels sont traités dans la plus stricte confidentialité, conformément au secret professionnel.",
@@ -148,78 +132,47 @@ export default function TraductionImmigrationPage() {
       />
 
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 py-20 lg:py-28 overflow-hidden">
-        <Image
-          src="/images/legal-documents.webp"
-          alt=""
-          fill
-          className="object-cover opacity-10 mix-blend-luminosity"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/95 to-navy-900/70" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-gold-500/10 border border-gold-500/20 rounded-full mb-6">
-              <Globe className="w-4 h-4 text-gold-400" />
-              <span className="text-gold-300 text-sm font-medium">Immigration & séjour</span>
-            </div>
-            <h1 className="text-4xl sm:text-5xl font-heading font-bold text-white leading-tight mb-6">
-              Traduction assermentée pour vos démarches{" "}
-              <span className="text-gold-400">d&apos;immigration</span>
-            </h1>
-            <p className="text-lg text-navy-200 leading-relaxed mb-8">
-              Visa, titre de séjour, naturalisation, OFPRA, préfecture… Nos traducteurs
-              assermentés prennent en charge tous vos documents pour que vos dossiers soient
-              acceptés du premier coup.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Link
-                href="/devis"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold-500 hover:bg-gold-600 text-white font-semibold rounded-lg transition-all shadow-lg shadow-gold-500/25"
-              >
-                Demander un devis gratuit <ArrowRight className="w-5 h-5" />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        image="/images/hero-dossier.webp"
+        note={<>Immigration & séjour</>}
+        title={<>Traduction assermentée pour vos démarches d&apos;immigration</>}
+        lead={
+          <>
+            Visa, titre de séjour, naturalisation, OFPRA, préfecture… Nos traducteurs assermentés
+            prennent en charge tous vos documents pour que vos dossiers soient acceptés du premier
+            coup.
+          </>
+        }
+      >
+        <Link href="/devis" className="btn">
+          Demander un devis gratuit
+        </Link>
+      </PageHero>
 
       {/* Info banner */}
-      <section className="bg-gold-50 border-b border-gold-200">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5">
-          <div className="flex items-center gap-3">
-            <AlertCircle className="w-5 h-5 text-gold-600 shrink-0" />
-            <p className="text-gold-800 text-sm">
-              <strong>Traduction assermentée obligatoire.</strong>{" "}La préfecture, l&apos;OFPRA et les
-              consulats exigent des traductions réalisées par un traducteur inscrit auprès de la
-              Cour d&apos;appel — et non une simple traduction libre.
-            </p>
-          </div>
-        </div>
-      </section>
+      <div className="wrap pt-12 lg:pt-16">
+        <p className="aside max-w-[820px]">
+          <strong className="font-semibold text-ink">Traduction assermentée obligatoire.</strong>{" "}La
+          préfecture, l&apos;OFPRA et les consulats exigent des traductions réalisées par un
+          traducteur inscrit auprès de la Cour d&apos;appel — et non une simple traduction libre.
+        </p>
+      </div>
 
       {/* Use cases */}
-      <section className="py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
-              Pour quelles démarches avez-vous besoin d&apos;une traduction ?
-            </h2>
-            <p className="text-navy-600 text-lg max-w-2xl mx-auto">
-              Toutes ces procédures exigent des traductions assermentées reconnues par les
-              autorités françaises.
+      <section className="band">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Pour quelles démarches avez-vous besoin d&apos;une traduction ?</h2>
+            <p className="txt">
+              Toutes ces procédures exigent des traductions assermentées reconnues par les autorités
+              françaises.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="items">
             {useCases.map((item) => (
-              <div
-                key={item.title}
-                className="bg-white rounded-2xl p-8 border border-navy-100 shadow-sm"
-              >
-                <h3 className="text-lg font-heading font-bold text-navy-900 mb-3">
-                  {item.title}
-                </h3>
-                <p className="text-navy-600 text-sm leading-relaxed">{item.description}</p>
+              <div key={item.title} className="item">
+                <h3 className="h3">{item.title}</h3>
+                <p className="txt">{item.description}</p>
               </div>
             ))}
           </div>
@@ -227,26 +180,16 @@ export default function TraductionImmigrationPage() {
       </section>
 
       {/* Features */}
-      <section className="bg-navy-50/50 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
-              Pourquoi choisir ATJ pour votre dossier d&apos;immigration ?
-            </h2>
+      <section className="band band-sheet">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Pourquoi choisir ATJ pour votre dossier d&apos;immigration ?</h2>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="items">
             {features.map((feature) => (
-              <div
-                key={feature.title}
-                className="bg-white rounded-2xl p-8 border border-navy-100 shadow-sm"
-              >
-                <div className="w-12 h-12 bg-navy-800 rounded-xl flex items-center justify-center mb-5">
-                  <feature.icon className="w-6 h-6 text-gold-400" />
-                </div>
-                <h3 className="text-lg font-heading font-bold text-navy-900 mb-2">
-                  {feature.title}
-                </h3>
-                <p className="text-navy-600 text-sm leading-relaxed">{feature.description}</p>
+              <div key={feature.title} className="item">
+                <h3 className="h3">{feature.title}</h3>
+                <p className="txt">{feature.description}</p>
               </div>
             ))}
           </div>
@@ -254,32 +197,23 @@ export default function TraductionImmigrationPage() {
       </section>
 
       {/* Documents */}
-      <section className="py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-6">
-                Documents pris en charge
-              </h2>
-              <p className="text-navy-600 text-lg mb-8">
+      <section className="band">
+        <div className="wrap">
+          <div className="split">
+            <div className="sec-head">
+              <h2 className="h2">Documents pris en charge</h2>
+              <p className="txt">
                 Nous traduisons tous les documents nécessaires à vos démarches d&apos;immigration,
                 quelle que soit la langue d&apos;origine.
               </p>
-              <Link
-                href="/traduction-documents-officiels"
-                className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-700 font-semibold"
-              >
-                Voir tous les types de documents <ArrowRight className="w-5 h-5" />
+              <Link href="/traduction-documents-officiels" className="link">
+                Voir tous les types de documents
               </Link>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="checks">
               {documents.map((doc) => (
-                <div
-                  key={doc}
-                  className="flex items-center gap-3 bg-navy-50 rounded-xl px-5 py-3.5"
-                >
-                  <CheckCircle className="w-4 h-4 text-gold-500 shrink-0" />
-                  <span className="text-navy-700 text-sm">{doc}</span>
+                <div key={doc} className="check text-ink!">
+                  {doc}
                 </div>
               ))}
             </div>
@@ -288,20 +222,18 @@ export default function TraductionImmigrationPage() {
       </section>
 
       {/* Process */}
-      <section className="bg-navy-50/50 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
-              Comment ça fonctionne ?
-            </h2>
-            <p className="text-navy-600 text-lg">Un processus simple en 4 étapes.</p>
+      <section className="band band-sheet">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Comment ça fonctionne ?</h2>
+            <p className="txt">Un processus simple en 4 étapes.</p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="steps">
             {steps.map((s) => (
               <div key={s.step} className="relative">
-                <div className="text-5xl font-heading font-bold text-gold-200 mb-4">{s.step}</div>
-                <h3 className="text-lg font-heading font-bold text-navy-900 mb-2">{s.title}</h3>
-                <p className="text-navy-600 text-sm leading-relaxed">{s.description}</p>
+                <div className="step-n">{s.step}</div>
+                <h3 className="h3">{s.title}</h3>
+                <p className="txt">{s.description}</p>
               </div>
             ))}
           </div>
@@ -309,66 +241,61 @@ export default function TraductionImmigrationPage() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-navy-800 py-20 lg:py-28">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-heading font-bold text-white mb-12 text-center">
-            Questions fréquentes
-          </h2>
-          <div className="space-y-6">
+      <section className="band">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Questions fréquentes</h2>
+          </div>
+          <div className="faq">
             {[
               {
-                q: "L'OFPRA accepte-t-il les traductions numériques ?",
+                q: "L'OFPRA accepte-t-il les traductions numériques ?",
                 a: "L'OFPRA accepte les traductions assermentées en version numérique (PDF signé) dans la plupart des cas. Selon la procédure, un envoi postal de l'original certifié peut être demandé. Nous vous guidons selon votre situation.",
               },
               {
-                q: "Combien de temps faut-il pour une traduction d'acte de naissance ?",
+                q: "Combien de temps faut-il pour une traduction d'acte de naissance ?",
                 a: "Un acte de naissance standard est généralement traduit en 1 à 2 jours ouvrables. En service express, nous pouvons livrer sous 24 à 48h.",
               },
               {
-                q: "Ma préfecture demande une traduction assermentée, est-ce bien ce que vous faites ?",
+                q: "Ma préfecture demande une traduction assermentée, est-ce bien ce que vous faites ?",
                 a: "Oui. Toutes nos traductions sont réalisées par des traducteurs inscrits sur la liste officielle des experts judiciaires de la Cour d'appel. Elles portent le cachet, la signature et le numéro d'inscription du traducteur, et sont acceptées par toutes les préfectures françaises.",
               },
               {
-                q: "Je parle couramment la langue, puis-je faire la traduction moi-même ?",
+                q: "Je parle couramment la langue, puis-je faire la traduction moi-même ?",
                 a: "Non. Même si vous maîtrisez la langue, les administrations françaises exigent une traduction réalisée par un traducteur assermenté (expert judiciaire). Une traduction faite par vos soins ou par un particulier ne sera pas acceptée.",
               },
             ].map((faq) => (
-              <div
-                key={faq.q}
-                className="bg-navy-700/50 rounded-xl p-6 border border-navy-600/30"
-              >
-                <h3 className="text-white font-semibold mb-3">{faq.q}</h3>
-                <p className="text-navy-300 text-sm leading-relaxed">{faq.a}</p>
-              </div>
+              <details key={faq.q}>
+                <summary className="h3">{faq.q}</summary>
+                <p className="txt">{faq.a}</p>
+              </details>
             ))}
           </div>
-          <div className="mt-10 text-center">
-            <Link
-              href="/faq"
-              className="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 font-semibold text-sm"
-            >
-              Voir toutes nos questions fréquentes <ArrowRight className="w-4 h-4" />
+          <div className="mt-8">
+            <Link href="/faq" className="link">
+              Voir toutes nos questions fréquentes
             </Link>
           </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gradient-to-r from-gold-50 to-navy-50">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-heading font-bold text-navy-900 mb-6">
-            Besoin d&apos;une traduction pour votre dossier d&apos;immigration ?
-          </h2>
-          <p className="text-navy-600 text-lg mb-8">
-            Envoyez-nous vos documents et recevez un devis gratuit sous 2h. Nos traducteurs
-            assermentés prennent en charge votre dossier avec rapidité et précision.
-          </p>
-          <Link
-            href="/devis"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-gold-500 hover:bg-gold-600 text-white font-semibold rounded-lg transition-all shadow-lg shadow-gold-500/25"
-          >
-            Demander un devis gratuit <ArrowRight className="w-5 h-5" />
-          </Link>
+      <section className="band band-tint">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">
+              Besoin d&apos;une traduction pour votre dossier d&apos;immigration ?
+            </h2>
+          </div>
+          <div>
+            <p className="mb-8 max-w-[620px] text-lg leading-[30px] text-ink-2">
+              Envoyez-nous vos documents et recevez un devis gratuit sous 2h. Nos traducteurs
+              assermentés prennent en charge votre dossier avec rapidité et précision.
+            </p>
+            <Link href="/devis" className="btn">
+              Demander un devis gratuit
+            </Link>
+          </div>
         </div>
       </section>
     </>

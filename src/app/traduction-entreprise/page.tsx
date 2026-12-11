@@ -1,18 +1,7 @@
 import Link from "next/link";
-import Image from "next/image";
 import type { Metadata } from "next";
-import {
-  Briefcase,
-  ArrowRight,
-  CheckCircle,
-  Clock,
-  Shield,
-  Lock,
-  FileCheck,
-  Globe,
-  TrendingUp,
-  Users,
-} from "lucide-react";
+import { Check } from "lucide-react";
+import { PageHero } from "@/components/PageHero";
 
 export const metadata: Metadata = {
   title: "Traduction juridique pour entreprises : contrats, RH",
@@ -25,37 +14,31 @@ export const metadata: Metadata = {
 
 const features = [
   {
-    icon: Lock,
     title: "Confidentialité des affaires",
     description:
       "Vos documents stratégiques (contrats, accords de confidentialité, plans d'affaires) sont traités sous strict secret professionnel. Signature de NDA sur demande.",
   },
   {
-    icon: FileCheck,
     title: "Précision terminologique",
     description:
       "Nos traducteurs sont spécialisés par secteur — droit des affaires, RH, finance, propriété intellectuelle — pour une terminologie irréprochable dans chaque domaine.",
   },
   {
-    icon: Clock,
     title: "Délais adaptés aux projets",
     description:
       "Livraison standard sous 3–5 jours, express sous 48h. Pour les projets de grande envergure, nous établissons un planning de livraison en phases adapté à vos échéances.",
   },
   {
-    icon: Globe,
     title: "30+ langues",
     description:
       "Vos partenaires, fournisseurs et clients sont partout dans le monde. Nous couvrons toutes les combinaisons linguistiques nécessaires à vos opérations internationales.",
   },
   {
-    icon: TrendingUp,
     title: "Devis adapté aux volumes",
     description:
       "Conditions préférentielles pour les contrats-cadres et volumes récurrents. Facturation mensuelle consolidée disponible pour les grandes entreprises.",
   },
   {
-    icon: Users,
     title: "Interlocuteur dédié",
     description:
       "Un chef de projet attitré pour chaque compte entreprise. Suivi de vos commandes, historique des traductions et gestion des glossaires maison.",
@@ -64,7 +47,6 @@ const features = [
 
 const useCases = [
   {
-    icon: Briefcase,
     title: "Développement international",
     items: [
       "Contrats de distribution et d'agence",
@@ -74,7 +56,6 @@ const useCases = [
     ],
   },
   {
-    icon: Users,
     title: "Ressources humaines",
     items: [
       "Contrats de travail internationaux",
@@ -84,7 +65,6 @@ const useCases = [
     ],
   },
   {
-    icon: Shield,
     title: "Conformité et réglementation",
     items: [
       "Politiques de conformité (RGPD, AML)",
@@ -94,7 +74,6 @@ const useCases = [
     ],
   },
   {
-    icon: TrendingUp,
     title: "Finance et comptabilité",
     items: [
       "Rapports annuels et bilans",
@@ -104,7 +83,6 @@ const useCases = [
     ],
   },
   {
-    icon: FileCheck,
     title: "Propriété intellectuelle",
     items: [
       "Brevets et demandes PCT",
@@ -114,7 +92,6 @@ const useCases = [
     ],
   },
   {
-    icon: Globe,
     title: "Appels d'offres et marchés",
     items: [
       "Dossiers de candidature internationaux",
@@ -167,7 +144,7 @@ export default function TraductionEntreprisePage() {
               name: "ATJ - Agence de Traduction Juridique",
             },
             description:
-              "Service de traduction juridique pour entreprises : contrats internationaux, RH, conformité, propriété intellectuelle. Devis sur mesure et interlocuteur dédié.",
+              "Service de traduction juridique pour entreprises : contrats internationaux, RH, conformité, propriété intellectuelle. Devis sur mesure et interlocuteur dédié.",
             areaServed: "FR",
             serviceType: "Traduction juridique entreprise",
           }),
@@ -175,75 +152,41 @@ export default function TraductionEntreprisePage() {
       />
 
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 py-20 lg:py-28 overflow-hidden">
-        <Image
-          src="/images/team-office.webp"
-          alt=""
-          fill
-          className="object-cover opacity-10 mix-blend-luminosity"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-navy-900/95 to-navy-900/70" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-gold-500/10 border border-gold-500/20 rounded-full mb-6">
-              <Briefcase className="w-4 h-4 text-gold-400" />
-              <span className="text-gold-300 text-sm font-medium">
-                Entreprises &amp; organisations
-              </span>
-            </div>
-            <h1 className="text-4xl sm:text-5xl font-heading font-bold text-white leading-tight mb-6">
-              Traduction juridique pour{" "}
-              <span className="text-gold-400">les entreprises</span>
-            </h1>
-            <p className="text-lg text-navy-200 leading-relaxed mb-8">
-              Contrats internationaux, documents RH, conformité réglementaire, propriété
-              intellectuelle… ATJ accompagne les entreprises françaises et étrangères dans toutes
-              leurs opérations nécessitant une traduction juridique précise et confidentielle.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Link
-                href="/devis"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold-500 hover:bg-gold-600 text-white font-semibold rounded-lg transition-all shadow-lg shadow-gold-500/25"
-              >
-                Demander un devis <ArrowRight className="w-5 h-5" />
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-lg transition-all border border-white/20"
-              >
-                Parler à un expert
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        image="/images/team-office.webp"
+        note={<>Entreprises &amp; organisations</>}
+        title={<>Traduction juridique pour les entreprises</>}
+        lead={
+          <>
+            Contrats internationaux, documents RH, conformité réglementaire, propriété
+            intellectuelle… ATJ accompagne les entreprises françaises et étrangères dans toutes
+            leurs opérations nécessitant une traduction juridique précise et confidentielle.
+          </>
+        }
+      >
+        <Link href="/devis" className="btn">
+          Demander un devis
+        </Link>
+        <Link href="/contact" className="btn btn-line">
+          Parler à un expert
+        </Link>
+      </PageHero>
 
       {/* Features */}
-      <section className="py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
-              Un service taillé pour les exigences de l&apos;entreprise
-            </h2>
-            <p className="text-navy-600 text-lg max-w-2xl mx-auto">
-              Nous comprenons vos contraintes : délais serrés, terminologie sectorielle, volumes
+      <section className="band">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Un service taillé pour les exigences de l&apos;entreprise</h2>
+            <p className="txt">
+              Nous comprenons vos contraintes : délais serrés, terminologie sectorielle, volumes
               importants et obligation absolue de confidentialité.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="items">
             {features.map((feature) => (
-              <div
-                key={feature.title}
-                className="bg-white rounded-2xl p-8 border border-navy-100 shadow-sm"
-              >
-                <div className="w-12 h-12 bg-navy-800 rounded-xl flex items-center justify-center mb-5">
-                  <feature.icon className="w-6 h-6 text-gold-400" />
-                </div>
-                <h3 className="text-lg font-heading font-bold text-navy-900 mb-2">
-                  {feature.title}
-                </h3>
-                <p className="text-navy-600 text-sm leading-relaxed">{feature.description}</p>
+              <div key={feature.title} className="item">
+                <h3 className="h3">{feature.title}</h3>
+                <p className="txt">{feature.description}</p>
               </div>
             ))}
           </div>
@@ -251,32 +194,24 @@ export default function TraductionEntreprisePage() {
       </section>
 
       {/* Use cases */}
-      <section className="bg-navy-50/50 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
-              Documents et cas d&apos;usage
-            </h2>
-            <p className="text-navy-600 text-lg max-w-2xl mx-auto">
+      <section className="band band-sheet">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Documents et cas d&apos;usage</h2>
+            <p className="txt">
               Nous intervenons sur l&apos;ensemble du cycle de vie des documents juridiques et
               administratifs de votre entreprise.
             </p>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="items">
             {useCases.map((uc) => (
-              <div
-                key={uc.title}
-                className="bg-white rounded-2xl p-8 border border-navy-100 shadow-sm"
-              >
-                <div className="w-12 h-12 bg-navy-800 rounded-xl flex items-center justify-center mb-5">
-                  <uc.icon className="w-6 h-6 text-gold-400" />
-                </div>
-                <h3 className="text-lg font-heading font-bold text-navy-900 mb-4">{uc.title}</h3>
+              <div key={uc.title} className="item">
+                <h3 className="h3">{uc.title}</h3>
                 <ul className="space-y-2">
                   {uc.items.map((item) => (
-                    <li key={item} className="flex items-start gap-2.5">
-                      <CheckCircle className="w-4 h-4 text-gold-500 mt-0.5 shrink-0" />
-                      <span className="text-navy-600 text-sm">{item}</span>
+                    <li key={item} className="check">
+                      <Check aria-hidden />
+                      <span>{item}</span>
                     </li>
                   ))}
                 </ul>
@@ -287,22 +222,18 @@ export default function TraductionEntreprisePage() {
       </section>
 
       {/* Process */}
-      <section className="py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-heading font-bold text-navy-900 mb-4">
-              Notre processus pour les entreprises
-            </h2>
-            <p className="text-navy-600 text-lg">
-              Un accompagnement structuré du brief à la livraison finale.
-            </p>
+      <section className="band">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Notre processus pour les entreprises</h2>
+            <p className="txt">Un accompagnement structuré du brief à la livraison finale.</p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="steps">
             {steps.map((s) => (
               <div key={s.step}>
-                <div className="text-5xl font-heading font-bold text-gold-200 mb-4">{s.step}</div>
-                <h3 className="text-lg font-heading font-bold text-navy-900 mb-2">{s.title}</h3>
-                <p className="text-navy-600 text-sm leading-relaxed">{s.description}</p>
+                <div className="step-n">{s.step}</div>
+                <h3 className="h3">{s.title}</h3>
+                <p className="txt">{s.description}</p>
               </div>
             ))}
           </div>
@@ -310,56 +241,46 @@ export default function TraductionEntreprisePage() {
       </section>
 
       {/* Pricing callout */}
-      <section className="bg-navy-50/50 py-16 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-2xl p-8 lg:p-12 border border-navy-100 shadow-sm grid lg:grid-cols-2 gap-10 items-center">
+      <section className="band band-sheet">
+        <div className="wrap split">
+          <div className="sec-head">
+            <span className="note mb-2 block">Devis entreprise</span>
+            <h2 className="h2">Un devis adapté à vos volumes</h2>
+          </div>
+          <div className="max-w-[700px]">
+            <p className="txt">
+              Chaque projet fait l&apos;objet d&apos;un{" "}
+              <strong className="font-medium text-ink">devis gratuit</strong>, établi selon les
+              langues, le volume et les délais. Contrats-cadres annuels disponibles pour les
+              entreprises avec besoins récurrents.
+            </p>
+            <ul className="my-6 space-y-2">
+              {[
+                "Facturation mensuelle consolidée",
+                "Glossaires métier conservés et réutilisés",
+                "Interlocuteur dédié et reporting mensuel",
+                "Priorité de traitement sur les urgences",
+              ].map((item) => (
+                <li key={item} className="check">
+                  <Check aria-hidden />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <Link href="/tarifs" className="link">
+              Comment est établi votre devis
+            </Link>
+          </div>
+          <div className="panel flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
             <div>
-              <p className="text-xs font-semibold text-navy-400 uppercase tracking-wide mb-2">
-                Devis entreprise
-              </p>
-              <h2 className="text-2xl sm:text-3xl font-heading font-bold text-navy-900 mb-4">
-                Un devis adapté à vos volumes
-              </h2>
-              <p className="text-navy-600 leading-relaxed mb-6">
-                Chaque projet fait l&apos;objet d&apos;un{" "}
-                <strong className="text-navy-900">devis gratuit</strong>, établi selon les langues, le
-                volume et les délais. Contrats-cadres annuels disponibles pour les entreprises avec besoins récurrents.
-              </p>
-              <ul className="space-y-2.5 mb-8">
-                {[
-                  "Facturation mensuelle consolidée",
-                  "Glossaires métier conservés et réutilisés",
-                  "Interlocuteur dédié et reporting mensuel",
-                  "Priorité de traitement sur les urgences",
-                ].map((item) => (
-                  <li key={item} className="flex items-center gap-2.5">
-                    <CheckCircle className="w-4 h-4 text-gold-500 shrink-0" />
-                    <span className="text-navy-700 text-sm">{item}</span>
-                  </li>
-                ))}
-              </ul>
-              <Link
-                href="/tarifs"
-                className="inline-flex items-center gap-2 text-gold-600 hover:text-gold-700 font-semibold text-sm"
-              >
-                Comment est établi votre devis <ArrowRight className="w-4 h-4" />
-              </Link>
+              <p className="h3 font-heading">Obtenez votre devis personnalisé</p>
+              <p className="small">Réponse sous 2h ouvrées</p>
             </div>
-            <div className="bg-navy-800 rounded-2xl p-8 text-center">
-              <p className="text-navy-300 text-sm mb-2">Obtenez votre devis personnalisé</p>
-              <p className="text-white font-heading font-bold text-xl mb-6">
-                Réponse sous 2h ouvrées
-              </p>
-              <Link
-                href="/devis"
-                className="block w-full text-center px-8 py-4 bg-gold-500 hover:bg-gold-600 text-white font-semibold rounded-lg transition-all shadow-lg shadow-gold-500/25 mb-4"
-              >
+            <div className="actions">
+              <Link href="/devis" className="btn">
                 Demander un devis
               </Link>
-              <Link
-                href="/contact"
-                className="block w-full text-center px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-lg transition-all border border-white/20"
-              >
+              <Link href="/contact" className="btn btn-line">
                 Parler à un expert
               </Link>
             </div>
@@ -368,12 +289,12 @@ export default function TraductionEntreprisePage() {
       </section>
 
       {/* Testimonials */}
-      <section className="bg-navy-800 py-20 lg:py-28">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-heading font-bold text-white mb-12 text-center">
-            Ils nous font confiance
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6">
+      <section className="band">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Ils nous font confiance</h2>
+          </div>
+          <div className="items">
             {[
               {
                 quote:
@@ -396,40 +317,36 @@ export default function TraductionEntreprisePage() {
                 author: "Compliance officer, société pharmaceutique",
               },
             ].map((t) => (
-              <div key={t.author} className="bg-navy-700/50 rounded-xl p-6 border border-navy-600/30">
-                <p className="text-navy-200 text-sm leading-relaxed mb-4 italic">
+              <figure key={t.author} className="item">
+                <blockquote className="font-heading text-lg leading-[30px]">
                   &ldquo;{t.quote}&rdquo;
-                </p>
-                <p className="text-gold-400 text-sm font-semibold">{t.author}</p>
-              </div>
+                </blockquote>
+                <figcaption className="small mt-3">{t.author}</figcaption>
+              </figure>
             ))}
           </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gradient-to-r from-gold-50 to-navy-50">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-heading font-bold text-navy-900 mb-6">
-            Faisons connaissance
-          </h2>
-          <p className="text-navy-600 text-lg mb-8">
-            Transmettez-nous votre premier projet et découvrez un service de traduction juridique
-            à la hauteur de vos exigences professionnelles.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/devis"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold-500 hover:bg-gold-600 text-white font-semibold rounded-lg transition-all shadow-lg shadow-gold-500/25"
-            >
-              Soumettre un projet <ArrowRight className="w-5 h-5" />
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-navy-800 hover:bg-navy-700 text-white font-semibold rounded-lg transition-all"
-            >
-              Parler à un expert
-            </Link>
+      <section className="band band-tint">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Faisons connaissance</h2>
+          </div>
+          <div>
+            <p className="mb-8 max-w-[620px] text-lg leading-[30px] text-ink-2">
+              Transmettez-nous votre premier projet et découvrez un service de traduction juridique
+              à la hauteur de vos exigences professionnelles.
+            </p>
+            <div className="actions">
+              <Link href="/devis" className="btn">
+                Soumettre un projet
+              </Link>
+              <Link href="/contact" className="btn btn-line">
+                Parler à un expert
+              </Link>
+            </div>
           </div>
         </div>
       </section>

@@ -3,9 +3,9 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 const footerLinks = {
   services: [
-    { name: "Traduction Assermentée", href: "/traduction-assermentee" },
-    { name: "Traduction Certifiée", href: "/traduction-certifiee" },
-    { name: "Documents Officiels", href: "/traduction-documents-officiels" },
+    { name: "Traduction assermentée", href: "/traduction-assermentee" },
+    { name: "Traduction certifiée", href: "/traduction-certifiee" },
+    { name: "Documents officiels", href: "/traduction-documents-officiels" },
     { name: "Pour les particuliers", href: "/traduction-particuliers" },
     { name: "Pour l'immigration", href: "/traduction-immigration" },
     { name: "Pour les avocats et notaires", href: "/traduction-juridique-cabinets" },
@@ -24,39 +24,34 @@ const footerLinks = {
 
 export function Footer() {
   return (
-    <footer className="bg-navy-900 text-navy-200">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+    <footer className="on-dark bg-night text-[#c3cde0]">
+      <div className="wrap py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-6">
-              <div className="flex items-center justify-center w-12 h-12 bg-navy-700 rounded-lg">
-                <span className="text-gold-400 font-heading font-bold text-xl">ATJ</span>
+              <div className="flex h-9 w-11 items-center justify-center rounded bg-white">
+                <span className="font-heading text-[15px] font-medium text-ink">ATJ</span>
               </div>
-              <div>
-                <p className="text-white font-heading font-bold text-lg leading-tight">
-                  Agence de Traduction
-                </p>
-                <p className="text-gold-400 text-xs font-semibold tracking-wider uppercase">
-                  Juridique
-                </p>
-              </div>
+              <p className="font-heading text-[17px] leading-5 font-medium text-white">
+                Agence de traduction juridique
+              </p>
             </div>
-            <p className="text-navy-300 text-sm leading-relaxed mb-6">
-              Cabinet spécialiste de la traduction juridique assermentée et certifiée à Paris.
-              Des traducteurs experts au service de vos documents officiels.
+            <p className="max-w-[280px] text-[15px] leading-6">
+              Cabinet spécialiste de la traduction juridique assermentée et certifiée à Paris. Des
+              traducteurs experts au service de vos documents officiels.
             </p>
           </div>
 
           {/* Services */}
           <div>
-            <h3 className="text-white font-heading font-semibold text-lg mb-4">Nos Services</h3>
+            <p className="mb-4 font-heading text-lg text-white">Nos services</p>
             <ul className="space-y-3">
               {footerLinks.services.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-navy-300 hover:text-gold-400 text-sm transition-colors"
+                    className="text-[15px] leading-6 transition-colors hover:text-white"
                   >
                     {link.name}
                   </Link>
@@ -67,13 +62,13 @@ export function Footer() {
 
           {/* Agence */}
           <div>
-            <h3 className="text-white font-heading font-semibold text-lg mb-4">L&apos;Agence</h3>
+            <p className="mb-4 font-heading text-lg text-white">L&apos;agence</p>
             <ul className="space-y-3">
               {footerLinks.agence.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-navy-300 hover:text-gold-400 text-sm transition-colors"
+                    className="text-[15px] leading-6 transition-colors hover:text-white"
                   >
                     {link.name}
                   </Link>
@@ -84,43 +79,43 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-white font-heading font-semibold text-lg mb-4">Contact</h3>
+            <p className="mb-4 font-heading text-lg text-white">Contact</p>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <Mail className="w-5 h-5 text-gold-400 mt-0.5 shrink-0" />
+                <Mail className="mt-1 h-4 w-4 shrink-0" />
                 <a
                   href="mailto:contact@agence-traduction-juridique.fr"
-                  className="text-navy-300 hover:text-gold-400 text-sm transition-colors"
+                  className="text-[15px] leading-6 transition-colors hover:text-white"
                 >
                   contact@agence-traduction-juridique.fr
                 </a>
               </li>
               <li className="flex items-start gap-3">
-                <Phone className="w-5 h-5 text-gold-400 mt-0.5 shrink-0" />
+                <Phone className="mt-1 h-4 w-4 shrink-0" />
                 <a
                   href="tel:+33675671260"
-                  className="text-navy-300 hover:text-gold-400 text-sm transition-colors"
+                  className="text-[15px] leading-6 transition-colors hover:text-white"
                 >
                   06 75 67 12 60
                 </a>
               </li>
               <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-gold-400 mt-0.5 shrink-0" />
-                <span className="text-navy-300 text-sm">Paris, France</span>
+                <MapPin className="mt-1 h-4 w-4 shrink-0" />
+                <span className="text-[15px] leading-6">Paris, France</span>
               </li>
             </ul>
           </div>
         </div>
 
         {/* Partner + credits */}
-        <div className="border-t border-navy-700 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-navy-400">
+        <div className="mt-12 flex flex-col gap-2 border-t border-white/15 pt-8 text-sm leading-6 lg:flex-row lg:justify-between lg:gap-8">
           <p>
             Besoin de traduction technique ?{" "}
             <a
               href="https://www.traduction-technique.fr"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gold-400 hover:text-gold-300 transition-colors"
+              className="underline decoration-white/30 underline-offset-4 transition-colors hover:text-white"
             >
               Consultez notre partenaire
             </a>
@@ -131,7 +126,7 @@ export function Footer() {
               href="https://c-traduction.fr"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gold-400 hover:text-gold-300 transition-colors"
+              className="underline decoration-white/30 underline-offset-4 transition-colors hover:text-white"
             >
               média spécialisé sur la traduction
             </a>
@@ -142,16 +137,16 @@ export function Footer() {
               href="https://willypaul.fr"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-navy-300 transition-colors"
+              className="underline decoration-white/30 underline-offset-4 transition-colors hover:text-white"
             >
               willypaul.fr
-            </a>
-            {" "}· conçu par{" "}
+            </a>{" "}
+            · conçu par{" "}
             <a
               href="https://www.timevo.io/fr"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-navy-300 transition-colors"
+              className="underline decoration-white/30 underline-offset-4 transition-colors hover:text-white"
             >
               Timevo
             </a>
@@ -159,16 +154,22 @@ export function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="border-t border-navy-700 mt-6 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-navy-400 text-sm">
+        <div className="mt-6 flex flex-col gap-3 border-t border-white/15 pt-6 sm:flex-row sm:justify-between">
+          <p className="text-sm leading-6">
             &copy; {new Date().getFullYear()} ATJ - Agence de Traduction Juridique. Tous droits
             réservés.
           </p>
-          <div className="flex gap-6">
-            <Link href="/mentions-legales" className="text-navy-400 hover:text-navy-300 text-sm transition-colors">
+          <div className="flex flex-wrap gap-x-6 gap-y-2">
+            <Link
+              href="/mentions-legales"
+              className=" hover:text-[15px] leading-6 transition-colors"
+            >
               Mentions légales
             </Link>
-            <Link href="/politique-de-confidentialite" className="text-navy-400 hover:text-navy-300 text-sm transition-colors">
+            <Link
+              href="/politique-de-confidentialite"
+              className=" hover:text-[15px] leading-6 transition-colors"
+            >
               Politique de confidentialité
             </Link>
           </div>

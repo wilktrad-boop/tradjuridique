@@ -1,11 +1,24 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { Shield, Clock, CheckCircle, Star } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { Check } from "lucide-react";
+import { PageHero } from "@/components/PageHero";
 
 const langues = [
-  "Anglais", "Espagnol", "Allemand", "Italien", "Portugais", "Arabe", "Chinois",
-  "Russe", "Turc", "Japonais", "Néerlandais", "Polonais", "Roumain", "Autre",
+  "Anglais",
+  "Espagnol",
+  "Allemand",
+  "Italien",
+  "Portugais",
+  "Arabe",
+  "Chinois",
+  "Russe",
+  "Turc",
+  "Japonais",
+  "Néerlandais",
+  "Polonais",
+  "Roumain",
+  "Autre",
 ];
 
 const typesDocs = [
@@ -24,85 +37,79 @@ const typesDocs = [
 
 export default function DevisPage() {
   const [submitted, setSubmitted] = useState(false);
-  const [count, setCount] = useState(248);
+  const [failed, setFailed] = useState(false);
+  const formRef = useRef<HTMLFormElement>(null);
 
+  // Reprend les choix faits dans le formulaire de l'accueil (?document=&de=&vers=)
   useEffect(() => {
-    const id = setInterval(() => setCount((c) => c + 1), 30000);
-    return () => clearInterval(id);
+    const params = new URLSearchParams(window.location.search);
+    const choix: Record<string, string | null> = {
+      type_document: params.get("document"),
+      langue_source: params.get("de"),
+      langue_cible: params.get("vers"),
+    };
+    for (const [name, value] of Object.entries(choix)) {
+      const field = formRef.current?.elements.namedItem(name);
+      if (!value || !(field instanceof HTMLSelectElement)) continue;
+      const option = Array.from(field.options).find((o) => o.text === value);
+      if (option) field.value = option.value;
+    }
   }, []);
 
   return (
     <>
-      <section className="bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl sm:text-5xl font-heading font-bold text-white mb-6">
-            Demandez votre <span className="text-gold-400">devis gratuit</span>
-          </h1>
-          <p className="text-lg text-navy-200 max-w-2xl mx-auto">
-            Remplissez le formulaire ci-dessous et recevez un devis détaillé pour votre
-            traduction juridique sous 2 heures.
-          </p>
-          <div className="flex flex-wrap justify-center gap-6 mt-10">
-            {[
-              { icon: Shield, text: "Devis gratuit et sans engagement" },
-              { icon: Clock, text: "Réponse sous 2 heures" },
-              { icon: CheckCircle, text: "Confidentialité garantie" },
-            ].map((item) => (
-              <div key={item.text} className="flex items-center gap-2 text-navy-300 text-sm">
-                <item.icon className="w-4 h-4 text-gold-400" />
-                {item.text}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PageHero
+        image="/images/hero-bureau.webp"
+        title={<>Demandez votre devis gratuit</>}
+        lead={
+          <>
+            Remplissez le formulaire ci-dessous et recevez un devis détaillé pour votre traduction
+            juridique sous 2 heures.
+          </>
+        }
+      />
 
-      <section className="bg-white border-b border-navy-100">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-8">
-          <div className="grid grid-cols-3 divide-x divide-navy-100 text-center">
-            <div className="px-4">
-              <p className="text-3xl font-heading font-bold text-navy-800 tabular-nums">{count}</p>
-              <p className="text-navy-500 text-xs mt-1">Documents traduits en 2026</p>
-            </div>
-            <div className="px-4">
-              <div className="flex justify-center gap-0.5 mb-1">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="w-4 h-4 text-gold-400 fill-gold-400" />
-                ))}
-              </div>
-              <p className="text-2xl font-heading font-bold text-navy-800">4,9/5</p>
-              <p className="text-navy-500 text-xs mt-1">Note clients (127 avis)</p>
-            </div>
-            <div className="px-4">
-              <p className="text-3xl font-heading font-bold text-navy-800">2h</p>
-              <p className="text-navy-500 text-xs mt-1">Délai de réponse moyen</p>
-            </div>
+      <section className="band">
+        <div className="wrap split">
+          <div className="sec-head">
+            <h2 className="h2">Un prix ferme avant la commande</h2>
+            <ul className="mt-6">
+              {[
+                "Devis gratuit et sans engagement",
+                "Réponse sous 2 heures",
+                "Confidentialité garantie",
+              ].map((item) => (
+                <li key={item} className="check border-t border-line py-3">
+                  <Check aria-hidden />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p>
+              Vous préférez en parler ? Appelez le{" "}
+              <a href="tel:+33675671260" className="link">
+                06 75 67 12 60
+              </a>
+              .
+            </p>
           </div>
-        </div>
-      </section>
-
-      <section className="py-20 lg:py-28">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="bg-white rounded-2xl p-8 lg:p-12 border border-navy-100 shadow-sm">
+          <div className="panel lg:p-10!">
             {submitted ? (
-              <div className="text-center py-12">
-                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <CheckCircle className="w-8 h-8 text-green-600" />
-                </div>
-                <h2 className="text-2xl font-heading font-bold text-navy-900 mb-4">
-                  Demande de devis envoyée !
-                </h2>
-                <p className="text-navy-600 max-w-md mx-auto">
+              <div role="status" className="py-6">
+                <h2 className="h2">Demande de devis envoyée</h2>
+                <p className="txt mt-4">
                   Merci pour votre demande. Notre équipe vous enverra un devis détaillé sous 2
                   heures ouvrables.
                 </p>
               </div>
             ) : (
               <form
+                ref={formRef}
                 action="https://formspree.io/f/maqlnvog"
                 method="POST"
                 onSubmit={async (e) => {
                   e.preventDefault();
+                  setFailed(false);
                   const form = e.currentTarget;
                   try {
                     const res = await fetch(form.action, {
@@ -111,62 +118,74 @@ export default function DevisPage() {
                       headers: { Accept: "application/json" },
                     });
                     if (res.ok) setSubmitted(true);
-                  } catch {}
+                    else setFailed(true);
+                  } catch {
+                    setFailed(true);
+                  }
                 }}
                 className="space-y-8"
               >
                 <input type="hidden" name="_subject" value="Nouveau devis - ATJ" />
-                {/* Honeypot anti-spam Formspree : invisible pour les visiteurs, les robots le remplissent */}
-                <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ display: "none" }} />
+                {/* Honeypot anti-spam Formspree : invisible pour les visiteurs, les robots le remplissent */}
+                <input
+                  type="text"
+                  name="_gotcha"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  style={{ display: "none" }}
+                />
                 {/* Coordonnées */}
                 <div>
-                  <h2 className="text-xl font-heading font-bold text-navy-900 mb-6 pb-3 border-b border-navy-100">
-                    Vos coordonnées
-                  </h2>
+                  <h2 className="h3 mb-5">Vos coordonnées</h2>
                   <div className="grid sm:grid-cols-2 gap-6">
                     <div>
-                      <label className="block text-sm font-medium text-navy-700 mb-2">
+                      <label htmlFor="nom" className="label">
                         Nom complet *
                       </label>
                       <input
+                        id="nom"
                         name="nom"
                         type="text"
                         required
-                        className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
+                        className="field"
                         placeholder="Votre nom"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-navy-700 mb-2">
+                      <label htmlFor="email" className="label">
                         Email *
                       </label>
                       <input
+                        id="email"
                         name="email"
                         type="email"
                         required
-                        className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
+                        className="field"
                         placeholder="votre@email.com"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-navy-700 mb-2">
+                      <label htmlFor="telephone" className="label">
                         Téléphone
                       </label>
                       <input
+                        id="telephone"
                         name="telephone"
                         type="tel"
-                        className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
+                        className="field"
                         placeholder="01 23 45 67 89"
                       />
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-navy-700 mb-2">
+                      <label htmlFor="societe" className="label">
                         Société / Cabinet
                       </label>
                       <input
+                        id="societe"
                         name="societe"
                         type="text"
-                        className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
+                        className="field"
                         placeholder="Nom de votre structure"
                       />
                     </div>
@@ -175,80 +194,74 @@ export default function DevisPage() {
 
                 {/* Détails traduction */}
                 <div>
-                  <h2 className="text-xl font-heading font-bold text-navy-900 mb-6 pb-3 border-b border-navy-100">
-                    Détails de la traduction
-                  </h2>
+                  <h2 className="h3 mb-5">Détails de la traduction</h2>
                   <div className="space-y-6">
                     <div className="grid sm:grid-cols-2 gap-6">
                       <div>
-                        <label className="block text-sm font-medium text-navy-700 mb-2">
+                        <label htmlFor="langue_source" className="label">
                           Langue source *
                         </label>
-                        <select
-                          name="langue_source"
-                          required
-                          className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
-                        >
+                        <select id="langue_source" name="langue_source" required className="field">
                           <option value="">Sélectionnez</option>
                           <option value="fr">Français</option>
                           {langues.map((l) => (
-                            <option key={l} value={l}>{l}</option>
+                            <option key={l} value={l}>
+                              {l}
+                            </option>
                           ))}
                         </select>
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-navy-700 mb-2">
+                        <label htmlFor="langue_cible" className="label">
                           Langue cible *
                         </label>
-                        <select
-                          name="langue_cible"
-                          required
-                          className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
-                        >
+                        <select id="langue_cible" name="langue_cible" required className="field">
                           <option value="">Sélectionnez</option>
                           <option value="fr">Français</option>
                           {langues.map((l) => (
-                            <option key={l} value={l}>{l}</option>
+                            <option key={l} value={l}>
+                              {l}
+                            </option>
                           ))}
                         </select>
                       </div>
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-navy-700 mb-2">
+                      <label htmlFor="type_document" className="label">
                         Type de document *
                       </label>
-                      <select
-                        name="type_document"
-                        required
-                        className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
-                      >
+                      <select id="type_document" name="type_document" required className="field">
                         <option value="">Sélectionnez le type de document</option>
                         {typesDocs.map((doc) => (
-                          <option key={doc} value={doc}>{doc}</option>
+                          <option key={doc} value={doc}>
+                            {doc}
+                          </option>
                         ))}
                       </select>
                     </div>
                     <div className="grid sm:grid-cols-2 gap-6">
                       <div>
-                        <label className="block text-sm font-medium text-navy-700 mb-2">
+                        <label htmlFor="nombre_pages" className="label">
                           Nombre de pages
                         </label>
                         <input
+                          id="nombre_pages"
                           name="nombre_pages"
                           type="number"
                           min="1"
-                          className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
+                          className="field"
                           placeholder="Ex: 3"
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-navy-700 mb-2">
+                        <label htmlFor="type_traduction" className="label">
                           Type de traduction *
                         </label>
                         <select
+                          id="type_traduction"
                           name="type_traduction"
                           required
-                          className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none"
+                          className="field"
                         >
                           <option value="">Sélectionnez</option>
                           <option>Traduction assermentée</option>
@@ -259,10 +272,10 @@ export default function DevisPage() {
                       </div>
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-navy-700 mb-2">
+                      <label htmlFor="delai" className="label">
                         Délai souhaité
                       </label>
-                      <select name="delai" className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none">
+                      <select id="delai" name="delai" className="field">
                         <option>Standard (5 jours)</option>
                         <option>Express (48h)</option>
                         <option>Urgent (24h)</option>
@@ -270,26 +283,33 @@ export default function DevisPage() {
                       </select>
                     </div>
                     <div>
-                      <label className="block text-sm font-medium text-navy-700 mb-2">
+                      <label htmlFor="informations" className="label">
                         Informations complémentaires
                       </label>
                       <textarea
+                        id="informations"
                         name="informations"
                         rows={4}
-                        className="w-full px-4 py-3 border border-navy-200 rounded-lg text-navy-900 focus:ring-2 focus:ring-gold-500 focus:border-gold-500 outline-none resize-none"
+                        className="field"
                         placeholder="Précisez vos besoins, contexte, délais..."
                       />
                     </div>
                   </div>
                 </div>
 
-                <button
-                  type="submit"
-                  className="w-full py-4 bg-gold-500 hover:bg-gold-600 text-white font-semibold rounded-lg transition-colors shadow-md shadow-gold-500/20 text-lg"
-                >
+                {failed && (
+                  <p role="alert" className="aside">
+                    L&apos;envoi n&apos;a pas abouti. Réessayez, ou écrivez-nous à{" "}
+                    <a href="mailto:contact@agence-traduction-juridique.fr" className="link">
+                      contact@agence-traduction-juridique.fr
+                    </a>
+                    .
+                  </p>
+                )}
+                <button type="submit" className="btn w-full cursor-pointer">
                   Recevoir mon devis gratuit
                 </button>
-                <p className="text-navy-400 text-xs text-center">
+                <p className="small">
                   En soumettant ce formulaire, vous acceptez d&apos;être contacté par notre équipe.
                   Vos données sont traitées de manière confidentielle.
                 </p>

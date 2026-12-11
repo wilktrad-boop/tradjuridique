@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, Calendar } from "lucide-react";
+import { PageHero } from "@/components/PageHero";
 
 export const metadata: Metadata = {
   title: "Blog traduction juridique : guides et conseils",
@@ -12,98 +12,86 @@ export const metadata: Metadata = {
 const articles = [
   {
     slug: "traduction-assermentee-acte-de-mariage",
-    title: "Traduction assermentée d'un acte de mariage : guide complet",
+    title: "Traduction assermentée d'un acte de mariage : guide complet",
     excerpt:
-      "Mariage mixte, naturalisation, regroupement familial, succession : quand et comment faire traduire un acte de mariage, quelle version fournir, prix et apostille.",
-    date: "2026-04-09",
+      "Mariage mixte, naturalisation, regroupement familial, succession : quand et comment faire traduire un acte de mariage, quelle version fournir, prix et apostille.",
     category: "Guide",
   },
   {
     slug: "traduction-assermentee-releve-de-notes",
-    title: "Traduction assermentée d'un relevé de notes : guide complet",
+    title: "Traduction assermentée d'un relevé de notes : guide complet",
     excerpt:
-      "Campus France, études à l'étranger, reconnaissance de diplôme : tout savoir sur la traduction officielle du relevé de notes, les pièges à éviter et les délais.",
-    date: "2026-04-09",
+      "Campus France, études à l'étranger, reconnaissance de diplôme : tout savoir sur la traduction officielle du relevé de notes, les pièges à éviter et les délais.",
     category: "Guide",
   },
   {
     slug: "difference-traduction-assermentee-certifiee",
-    title: "Traduction assermentée ou certifiée : quelle différence ?",
+    title: "Traduction assermentée ou certifiée : quelle différence ?",
     excerpt:
       "Comprendre les différences essentielles entre une traduction assermentée et une traduction certifiée pour choisir le bon service selon vos besoins.",
-    date: "2026-03-15",
     category: "Guide",
   },
   {
     slug: "prix-traduction-assermentee",
-    title: "Prix d'une traduction assermentée : de quoi dépend le devis",
+    title: "Prix d'une traduction assermentée : de quoi dépend le devis",
     excerpt:
       "Les facteurs qui font varier le prix d'une traduction assermentée, ce qu'un devis doit contenir et comment comparer deux propositions.",
-    date: "2026-03-12",
     category: "Prix",
   },
   {
     slug: "traduction-assermentee-permis-de-conduire",
-    title: "Traduction assermentée du permis de conduire : guide complet",
+    title: "Traduction assermentée du permis de conduire : guide complet",
     excerpt:
       "Tout ce que vous devez savoir pour faire traduire votre permis de conduire étranger par un traducteur assermenté en France.",
-    date: "2026-03-10",
     category: "Guide",
   },
   {
     slug: "traducteur-assermente-comment-devenir",
-    title: "Comment devenir traducteur assermenté en France ?",
+    title: "Comment devenir traducteur assermenté en France ?",
     excerpt:
       "Les étapes, conditions et démarches pour devenir traducteur assermenté inscrit auprès d'une Cour d'appel en France.",
-    date: "2026-03-08",
     category: "Métier",
   },
   {
     slug: "traduction-acte-de-naissance",
-    title: "Traduction assermentée d'un acte de naissance : démarches",
+    title: "Traduction assermentée d'un acte de naissance : démarches",
     excerpt:
-      "Guide pratique pour faire traduire un acte de naissance par un traducteur assermenté : procédure, délais, prix et conseils.",
-    date: "2026-03-05",
+      "Guide pratique pour faire traduire un acte de naissance par un traducteur assermenté : procédure, délais, prix et conseils.",
     category: "Guide",
   },
   {
     slug: "traduction-assermentee-anglais",
-    title: "Traduction assermentée anglais-français : tout savoir",
+    title: "Traduction assermentée anglais-français : tout savoir",
     excerpt:
-      "Tout sur la traduction assermentée entre l'anglais et le français : spécificités juridiques, délais, devis et points de vigilance.",
-    date: "2026-03-03",
+      "Tout sur la traduction assermentée entre l'anglais et le français : spécificités juridiques, délais, devis et points de vigilance.",
     category: "Langues",
   },
   {
     slug: "apostille-traduction-assermentee",
-    title: "Apostille et traduction assermentée : guide pratique",
+    title: "Apostille et traduction assermentée : guide pratique",
     excerpt:
-      "Comprendre le lien entre apostille et traduction assermentée : quand faut-il une apostille, comment l'obtenir et dans quels cas.",
-    date: "2026-02-28",
+      "Comprendre le lien entre apostille et traduction assermentée : quand faut-il une apostille, comment l'obtenir et dans quels cas.",
     category: "Guide",
   },
   {
     slug: "traduction-diplome-etranger",
-    title: "Faire traduire un diplôme étranger : procédure et délais",
+    title: "Faire traduire un diplôme étranger : procédure et délais",
     excerpt:
-      "Comment faire traduire un diplôme étranger en France : traduction assermentée, équivalences, procédure et délais.",
-    date: "2026-02-25",
+      "Comment faire traduire un diplôme étranger en France : traduction assermentée, équivalences, procédure et délais.",
     category: "Guide",
   },
   {
     slug: "traduction-contrat-commercial-international",
     title: "Traduction de contrats commerciaux internationaux",
     excerpt:
-      "Les enjeux de la traduction juridique des contrats commerciaux internationaux : clauses clés, terminologie et erreurs à éviter.",
-    date: "2026-02-22",
+      "Les enjeux de la traduction juridique des contrats commerciaux internationaux : clauses clés, terminologie et erreurs à éviter.",
     category: "Entreprises",
   },
   {
     slug: "traducteur-assermente-cour-appel-liste",
-    title: "Liste des traducteurs assermentés : Cour d'appel et démarches",
+    title: "Liste des traducteurs assermentés : Cour d'appel et démarches",
     excerpt:
-      "Comment trouver un traducteur assermenté inscrit auprès de la Cour d'appel : listes officielles, vérifications et conseils.",
-    date: "2026-02-20",
+      "Comment trouver un traducteur assermenté inscrit auprès de la Cour d'appel : listes officielles, vérifications et conseils.",
     category: "Guide",
   },
 ];
@@ -111,49 +99,24 @@ const articles = [
 export default function BlogPage() {
   return (
     <>
-      <section className="bg-gradient-to-br from-navy-800 via-navy-900 to-navy-950 py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl sm:text-5xl font-heading font-bold text-white mb-6">
-            Blog <span className="text-gold-400">traduction juridique</span>
-          </h1>
-          <p className="text-lg text-navy-200 max-w-2xl">
-            Guides pratiques, conseils et informations pour vos démarches de traduction
-            assermentée et certifiée.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title={<>Guides de la traduction juridique</>}
+        lead={
+          <>
+            Guides pratiques, conseils et informations pour vos démarches de traduction assermentée
+            et certifiée.
+          </>
+        }
+      />
 
-      <section className="py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <section className="band">
+        <div className="wrap">
+          <div className="items">
             {articles.map((article) => (
-              <Link
-                key={article.slug}
-                href={`/blog/${article.slug}`}
-                className="group bg-white rounded-2xl p-8 border border-navy-100 shadow-sm hover:shadow-xl hover:border-gold-200 transition-all duration-300 flex flex-col"
-              >
-                <div className="flex items-center gap-3 mb-4">
-                  <span className="px-3 py-1 bg-gold-50 text-gold-700 text-xs font-semibold rounded-full">
-                    {article.category}
-                  </span>
-                  <span className="flex items-center gap-1 text-navy-400 text-xs">
-                    <Calendar className="w-3 h-3" />
-                    {new Date(article.date).toLocaleDateString("fr-FR", {
-                      day: "numeric",
-                      month: "long",
-                      year: "numeric",
-                    })}
-                  </span>
-                </div>
-                <h2 className="text-lg font-heading font-bold text-navy-900 mb-3 group-hover:text-gold-600 transition-colors">
-                  {article.title}
-                </h2>
-                <p className="text-navy-600 text-sm leading-relaxed mb-4 flex-1">
-                  {article.excerpt}
-                </p>
-                <span className="inline-flex items-center gap-1 text-gold-600 font-semibold text-sm group-hover:gap-2 transition-all">
-                  Lire l&apos;article <ArrowRight className="w-4 h-4" />
-                </span>
+              <Link key={article.slug} href={`/blog/${article.slug}`} className="item">
+                <span className="note">{article.category}</span>
+                <h2 className="h3">{article.title}</h2>
+                <p className="txt">{article.excerpt}</p>
               </Link>
             ))}
           </div>
