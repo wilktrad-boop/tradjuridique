@@ -2,6 +2,7 @@
 
 import { PageHero } from "@/components/PageHero";
 import { useState } from "react";
+import { compterDemande } from "@/lib/suivi";
 
 const contactInfo = [
   {
@@ -85,8 +86,10 @@ export default function ContactPage() {
                       body: new FormData(form),
                       headers: { Accept: "application/json" },
                     });
-                    if (res.ok) setSubmitted(true);
-                    else setFailed(true);
+                    if (res.ok) {
+                      compterDemande("contact");
+                      setSubmitted(true);
+                    } else setFailed(true);
                   } catch {
                     setFailed(true);
                   }

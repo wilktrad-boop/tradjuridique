@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Check } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
+import { compterDemande } from "@/lib/suivi";
 
 const langues = [
   "Anglais",
@@ -117,8 +118,10 @@ export default function DevisPage() {
                       body: new FormData(form),
                       headers: { Accept: "application/json" },
                     });
-                    if (res.ok) setSubmitted(true);
-                    else setFailed(true);
+                    if (res.ok) {
+                      compterDemande("devis");
+                      setSubmitted(true);
+                    } else setFailed(true);
                   } catch {
                     setFailed(true);
                   }
